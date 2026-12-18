@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lukas Capetinga — Personal Trainer & Consultoria Online</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Tipografia Editorial dos Carrosséis (Condensed Display + Serif Itálica + Mono + Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Paleta Oficial Travada no Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0A385C',
+              dark: '#06233B',
+              light: '#124D7A'
+            },
+            crimson: {
+              DEFAULT: '#A3121F',
+              dark: '#7F0D17',
+              light: '#C41A29'
+            },
+            paper: {
+              DEFAULT: '#F7F4EE',
+              warm: '#EDE7DC',
+              line: '#D6CEBF'
+            }
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"Space Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Textura de azulejo/mosaico azul-marinho igual às capas do Instagram */
+    .bg-navy-mosaic {
+      background-color: #0A385C;
+      background-image:
+        linear-gradient(rgba(247, 244, 238, 0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(247, 244, 238, 0.055) 1px, transparent 1px),
+        radial-gradient(circle at 80% 15%, rgba(18, 77, 122, 0.75), transparent 55%);
+      background-size: 26px 26px, 26px 26px, 100% 100%;
+    }
+
+    /* Textura sutil de papel revista off-white */
+    .bg-paper-editorial {
+      background-color: #F7F4EE;
+      background-image: radial-gradient(rgba(10, 56, 92, 0.06) 0.75px, transparent 0.75px);
+      background-size: 16px 16px;
+    }
+
+    /* Papel pautado de caderno (usado na ficha 3x10 e na prancheta do WhatsApp) */
+    .bg-notebook {
+      background-color: #F7F4EE;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 31px,
+        rgba(10, 56, 92, 0.14) 31px,
+        rgba(10, 56, 92, 0.14) 32px
+      );
+    }
+
+    /* Sombras secas de colagem editorial (zero cara de SaaS) */
+    .shadow-collage-crimson {
+      box-shadow: 8px 8px 0px #A3121F;
+    }
+
+    .shadow-collage-navy {
+      box-shadow: 8px 8px 0px #0A385C;
+    }
+
+    .shadow-collage-paper {
+      box-shadow: 8px 8px 0px #F7F4EE;
+    }
+
+    /* Borda de selo/recorte estilo sticker na foto principal */
+    .sticker-outline {
+      filter: drop-shadow(0 0 0 #F7F4EE) drop-shadow(8px 8px 0px #A3121F);
+    }
+
+    /* Faixa de texto contínua (marquee) */
+    @keyframes marqueeRun {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeRun 26s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    /* Trava rolagem horizontal em telas mobile */
+    html, body {
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body class="bg-paper-editorial text-navy font-sans antialiased selection:bg-crimson selection:text-paper">
+
+  <!-- =========================================================
+       CABEÇALHO EDITORIAL (FAIXA ASSINATURA DOS CARROSSÉIS)
+  ========================================================== -->
+  <header class="sticky top-0 z-50 bg-navy-dark text-paper border-b-2 border-crimson">
+    <!-- Linha de assinatura editorial idêntica ao topo dos seus posts -->
+    <div class="border-b border-paper/15 py-1.5 px-4">
+      <div class="max-w-7xl mx-auto flex items-center justify-between font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-paper/80">
+        <span>@lukascapetinga.personal</span>
+        <span class="hidden sm:inline-flex items-center gap-2 font-bold text-paper">
+          <span class="text-crimson-light">★</span>
+          LUKAS CAPETINGA PERSONAL
+          <span class="text-crimson-light">★</span>
+        </span>
+        <span>São Paulo / Online</span>
+      </div>
+    </div>
+
+    <!-- Navegação principal -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#topo" class="flex items-baseline gap-2.5 group">
+        <span class="font-display text-2xl sm:text-3xl tracking-wider uppercase text-paper leading-none">
+          LUKAS CAPETINGA
+        </span>
+        <span class="hidden md:inline font-serif italic text-lg text-paper/80">
+          consultoria online
+        </span>
+      </a>
+
+      <!-- Links Desktop -->
+      <nav class="hidden md:flex items-center gap-7 font-mono text-xs uppercase tracking-widest text-paper/85">
+        <a href="#manifesto" class="hover:text-white underline-offset-4 hover:underline">O Método</a>
+        <a href="#resultados" class="hover:text-white underline-offset-4 hover:underline">Resultados</a>
+        <a href="#planos" class="hover:text-white underline-offset-4 hover:underline">Planos</a>
+        <a href="#sobre" class="hover:text-white underline-offset-4 hover:underline">Quem Sou</a>
+        <a href="#faq" class="hover:text-white underline-offset-4 hover:underline">Dúvidas</a>
+      </nav>
+
+      <!-- CTA Direto + Botão Menu Mobile -->
+      <div class="flex items-center gap-2.5">
+        <a href="#comecar" class="bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-[11px] sm:text-xs uppercase tracking-widest px-4 sm:px-5 py-2.5 rounded-md transition-colors">
+          Começar agora
+        </a>
+        <button id="menu-toggle" type="button" aria-label="Abrir navegação" class="md:hidden p-2.5 rounded-md border border-paper/25 text-paper hover:bg-paper/10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-drawer" class="hidden md:hidden bg-navy-dark border-t border-paper/15 px-4 py-4 space-y-1 font-mono text-xs uppercase tracking-widest">
+      <a href="#manifesto" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">O Método</a>
+      <a href="#resultados" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Resultados Reais</a>
+      <a href="#planos" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Planos e Preços</a>
+      <a href="#sobre" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Sobre o Lukas</a>
+      <a href="#faq" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Dúvidas</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO EDITORIAL (CAPA DE REVISTA + COLAGEM)
+  ========================================================== -->
+  <section id="topo" class="bg-navy-mosaic text-paper relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-24">
+    <!-- Estrela recortada decorativa no fundo -->
+    <svg class="hidden lg:block absolute -top-6 right-16 w-20 h-20 text-crimson opacity-90" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+      <polygon points="50,0 62,36 100,38 70,60 80,98 50,76 20,98 30,60 0,38 38,36"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+
+        <!-- Bloco Tipográfico Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Fita editorial inclinada -->
+          <div class="inline-block bg-paper text-navy font-mono text-[11px] font-bold uppercase tracking-[0.18em] px-3.5 py-1.5 rounded-sm -rotate-1 shadow-md">
+            Musculação • Consultoria Online • CREF 217730-G/SP
+          </div>
+
+          <!-- Manchete estilo capa de carrossel/revista -->
+          <div class="space-y-1">
+            <h1 class="font-display uppercase tracking-tight leading-[0.92] text-[3.2rem] sm:text-[4.6rem] lg:text-[5.6rem] text-paper">
+              VOCÊ NÃO É<br>
+              TODO MUNDO.<br>
+              <span class="block mt-2">
+                <span class="inline-block bg-crimson text-paper px-3 sm:px-4 py-1 rounded-sm -rotate-1 shadow-lg">
+                  SEU TREINO TAMBÉM NÃO.
+                </span>
+              </span>
+            </h1>
+          </div>
+
+          <!-- Subtítulo em Serifa Itálica (assinatura visual forte) -->
+          <p class="font-serif italic text-2xl sm:text-3xl lg:text-[2.15rem] text-paper/95 leading-snug max-w-2xl">
+            Treino individualizado no app, ajuste de execução por vídeo e periodização real — feito pra quem trabalha, tem vida social e cansou de treinar no escuro.
+          </p>
+
+          <!-- CTAs com contraste editorial -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <a href="#comecar" class="inline-flex items-center justify-center gap-2.5 bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-xs sm:text-sm uppercase tracking-widest px-7 py-4 rounded-md shadow-collage-paper transition-transform hover:-translate-y-0.5">
+              Montar meu treino agora
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#planos" class="inline-flex items-center justify-center gap-2 bg-transparent border-2 border-paper text-paper hover:bg-paper hover:text-navy font-mono font-bold text-xs sm:text-sm uppercase tracking-widest px-7 py-4 rounded-md transition-colors">
+              Ver planos e valores
+            </a>
+          </div>
+
+          <!-- Mini-especificações diretas (zero promessa vazia) -->
+          <div class="pt-3 border-t border-paper/15 grid grid-cols-3 gap-4 max-w-lg font-mono">
+            <div>
+              <div class="font-display text-2xl sm:text-3xl text-paper">10+ ANOS</div>
+              <div class="text-[10px] uppercase tracking-wider text-paper/70">De prática real</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl sm:text-3xl text-crimson-light">500+</div>
+              <div class="text-[10px] uppercase tracking-wider text-paper/70">Alunos atendidos</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl sm:text-3xl text-paper">R$100<span class="text-sm">/mês</span></div>
+              <div class="text-[10px] uppercase tracking-wider text-paper/70">A partir de</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bloco Visual Direito: Polaroid / Colagem Editorial do Lukas -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end pt-4 lg:pt-0">
+          <div class="relative w-full max-w-sm sm:max-w-md">
+            <!-- Fita adesiva vermelha no topo da polaroid -->
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 z-20 w-32 h-7 bg-crimson -rotate-2 rounded-sm shadow-md flex items-center justify-center">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-paper">LUKAS PERSONAL</span>
+            </div>
+
+            <!-- Moldura de Recorte Papel Off-White -->
+            <div class="bg-paper p-3 pb-4 rounded-md shadow-collage-crimson rotate-1">
+              <div class="relative aspect-[4/5] bg-navy-dark rounded-sm overflow-hidden">
+                <!--
+                  TROQUE O SRC ABAIXO PELA SUA FOTO REAL (ex: "./IMG_2092.jpg")
+                -->
+                <img
+                  src="https://placehold.co/800x1000/06233B/F7F4EE?text=SUA+FOTO+AQUI%0A(IMG_2092.jpg)"
+                  onerror="this.src='https://placehold.co/800x1000/0A385C/F7F4EE?text=Lukas+Capetinga'"
+                  alt="Lukas Capetinga na academia"
+                  class="w-full h-full object-cover object-top"
+                >
+                <!-- Carimbo circular no canto superior direito da foto -->
+                <div class="absolute top-3 right-3 w-20 h-20 rounded-full border-2 border-dashed border-paper bg-crimson/95 text-paper flex flex-col items-center justify-center text-center leading-tight rotate-12 shadow-md">
+                  <span class="font-mono text-[8px] uppercase tracking-wider">Treino</span>
+                  <span class="font-display text-sm uppercase tracking-wide">100% APP</span>
+                  <span class="font-mono text-[8px] uppercase">+ Vídeo</span>
+                </div>
+              </div>
+
+              <!-- Legenda manuscrita/editorial da Polaroid -->
+              <div class="mt-3 px-1 flex items-center justify-between text-navy">
+                <div>
+                  <span class="font-serif italic text-xl leading-none block">Treino possível de verdade.</span>
+                </div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-widest bg-navy text-paper px-2 py-1 rounded-sm">
+                  CREF 217730-G
+                </span>
+              </div>
+            </div>
+
+            <!-- Estrela vermelha sobrepondo canto inferior esquerdo -->
+            <svg class="absolute -bottom-6 -left-5 w-14 h-14 text-crimson drop-shadow" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+              <polygon points="50,2 63,35 98,38 71,61 80,96 50,76 20,96 29,61 2,38 37,35"/>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FAIXA EDITORIAL MARQUEE (VERMELHO CARMIM)
+  ========================================================== -->
+  <div class="bg-crimson text-paper py-3 border-y-2 border-navy-dark overflow-hidden">
+    <div class="marquee-track font-display text-lg sm:text-xl tracking-widest uppercase items-center">
+      <span class="mx-5">SEM FICHA GENÉRICA DE 3X10</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">TREINO NO APLICATIVO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">AUDITORIA DE VÍDEO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">PROGRESSÃO DE CARGA REAL</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">FEITO PRA SUA ROTINA</span>
+      <span class="text-paper/70">★</span>
+      <!-- Repetição para loop contínuo -->
+      <span class="mx-5">SEM FICHA GENÉRICA DE 3X10</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">TREINO NO APLICATIVO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">AUDITORIA DE VÍDEO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">PROGRESSÃO DE CARGA REAL</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">FEITO PRA SUA ROTINA</span>
+      <span class="text-paper/70">★</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SEÇÃO MANIFESTO: A FICHA 3X10 "REPROVADA" VS. CONSULTORIA
+       (Conecta diretamente com o estilo dos seus carrosséis)
+  ========================================================== -->
+  <section id="manifesto" class="bg-paper-editorial py-16 sm:py-24 border-b-2 border-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Esquerda: Ilustração Editorial da Ficha 3x10 Carimbada REPROVADO -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-notebook border-2 border-navy rounded-md p-6 sm:p-8 shadow-collage-navy -rotate-1">
+            <!-- Linha vermelha vertical estilo caderno -->
+            <div class="absolute top-0 bottom-0 left-9 w-px bg-crimson/35" aria-hidden="true"></div>
+
+            <!-- Fita azul segurando o papel -->
+            <div class="absolute -top-3.5 left-8 w-24 h-6 bg-navy rotate-2 rounded-sm"></div>
+
+            <div class="pl-6 relative">
+              <div class="flex items-center justify-between border-b-2 border-navy pb-2 mb-4">
+                <span class="font-display text-xl uppercase tracking-wide text-navy">FICHA PADRÃO DE ACADEMIA</span>
+                <span class="font-mono text-[10px] uppercase text-navy/60">CTRL+C</span>
+              </div>
+
+              <!-- Lista riscada -->
+              <ul class="font-mono text-xs sm:text-sm text-navy/65 space-y-3 line-through decoration-crimson/70">
+                <li class="flex justify-between"><span>01. Supino Reto</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>02. Supino Inclinado</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>03. Peck Deck</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>04. Crossover</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>05. Tríceps Corda</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>06. Esteira 1 hora</span><span>todo dia</span></li>
+              </ul>
+
+              <p class="mt-5 font-serif italic text-lg text-navy/80">
+                "Igual para 50 pessoas diferentes, sem olhar sua rotina, postura ou carga."
+              </p>
+
+              <!-- Carimbo gigante REPROVADO (igual ao seu Post 09!) -->
+              <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div class="border-4 border-crimson text-crimson font-display text-4xl sm:text-5xl uppercase tracking-widest px-5 py-1.5 rounded-sm -rotate-12 bg-paper/80 backdrop-blur-[1px]">
+                  REPROVADO
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direita: Como funciona de verdade na consultoria -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-block bg-crimson text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">
+            ★ Por que o seu treino trava
+          </div>
+
+          <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl uppercase leading-[0.95] text-navy">
+            VOCÊ NÃO PRECISA DE UM TREINO PERFEITO.<br>
+            <span class="font-serif italic lowercase font-normal text-crimson text-4xl sm:text-6xl">
+              precisa de um treino possível.
+            </span>
+          </h2>
+
+          <p class="text-navy/85 text-base sm:text-lg leading-relaxed">
+            A maioria desiste não por falta de vontade, mas porque tenta seguir fichas copiadas de quem vive de academia. Na minha consultoria, o treino se encaixa na sua vida — e não o contrário.
+          </p>
+
+          <!-- 4 entregas em layout de índice de revista (sem cards genéricos) -->
+          <div class="border-t-2 border-navy divide-y divide-navy/20">
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">01</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Avaliação da sua rotina
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Dias reais que você vai treinar, tempo disponível, dores articulares e aparelhos da sua academia.
+              </p>
+            </div>
+
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">02</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Treino direto no App
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Vídeos demonstrativos, séries, repetições, descanso e histórico de cargas na palma da mão.
+              </p>
+            </div>
+
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">03</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Correção por vídeo
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Execução feia com peso demais não gera resultado. Você envia o vídeo e eu ajusto sua técnica.
+              </p>
+            </div>
+
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">04</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Ajustes de verdade
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Nada de ficar 6 meses com o mesmo papel ou trocar de exercício toda semana sem progredir carga.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       RESULTADOS REAIS (GALERIA FOLHA DE CONTATO + DEPOIMENTOS)
+  ========================================================== -->
+  <section id="resultados" class="bg-navy-mosaic text-paper py-16 sm:py-24 border-b-2 border-crimson">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Cabeçalho Editorial -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="inline-block bg-paper text-navy font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+            ★ Antes e Depois
+          </span>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase leading-none text-paper">
+            RESULTADOS <span class="bg-crimson px-2.5 py-0.5 rounded-sm">REAIS</span>
+          </h2>
+        </div>
+        <p class="font-serif italic text-xl sm:text-2xl text-paper/85 max-w-md">
+          Gente real, com rotina corrida, que parou de inventar moda e seguiu o plano.
+        </p>
+      </div>
+
+      <!-- Grade 6 Antes e Depois estilo Moldura de Revista -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
+
+        <!-- Caso 01 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/06233B/F7F4EE?text=ALUNO+01%0AANTES" alt="Aluno 01 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/A3121F/F7F4EE?text=ALUNO+01%0ADEPOIS" alt="Aluno 01 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">01 // Aluno</span>
+            <span class="text-crimson font-bold">Recomposição</span>
+          </div>
+        </article>
+
+        <!-- Caso 02 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/06233B/F7F4EE?text=ALUNA+02%0AANTES" alt="Aluna 02 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/A3121F/F7F4EE?text=ALUNA+02%0ADEPOIS" alt="Aluna 02 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">02 // Aluna</span>
+            <span class="text-crimson font-bold">Definição & Glúteo</span>
+          </div>
+        </article>
+
+        <!-- Caso 03 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/06233B/F7F4EE?text=ALUNO+03%0AANTES" alt="Aluno 03 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/A3121F/F7F4EE?text=ALUNO+03%0ADEPOIS" alt="Aluno 03 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">03 // Aluno</span>
+            <span class="text-crimson font-bold">Definição Abdominal</span>
+          </div>
+        </article>
+
+        <!-- Caso 04 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/06233B/F7F4EE?text=ALUNA+04%0AANTES" alt="Aluna 04 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/A3121F/F7F4EE?text=ALUNA+04%0ADEPOIS" alt="Aluna 04 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">04 // Aluna</span>
+            <span class="text-crimson font-bold">Emagrecimento</span>
+          </div>
+        </article>
+
+        <!-- Caso 05 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/06233B/F7F4EE?text=ALUNO+05%0AANTES" alt="Aluno 05 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/A3121F/F7F4EE?text=ALUNO+05%0ADEPOIS" alt="Aluno 05 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">05 // Aluno</span>
+            <span class="text-crimson font-bold">Hipertrofia</span>
+          </div>
+        </article>
+
+        <!-- Caso 06 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/06233B/F7F4EE?text=ALUNA+06%0AANTES" alt="Aluna 06 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="https://placehold.co/400x530/A3121F/F7F4EE?text=ALUNA+06%0ADEPOIS" alt="Aluna 06 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">06 // Aluna</span>
+            <span class="text-crimson font-bold">Tônus & Força</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Faixa Editorial de Depoimentos (Recorte Off-White com Bordas de Jornal) -->
+      <div class="bg-paper text-navy rounded-md border-2 border-paper overflow-hidden grid grid-cols-1 md:grid-cols-3 divide-y-2 md:divide-y-0 md:divide-x-2 divide-navy">
+
+        <!-- Fran Cristina -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div class="font-display text-5xl sm:text-6xl text-crimson leading-none">-12 kg</div>
+              <span class="font-mono text-[10px] uppercase bg-navy text-paper px-2 py-0.5 rounded-sm">3 meses</span>
+            </div>
+            <div class="mt-3 font-mono text-xs uppercase tracking-wider font-bold text-navy">
+              Fran Cristina <span class="font-normal text-navy/65">• Trimestral</span>
+            </div>
+            <div class="mt-1 font-mono text-[11px] text-navy/70">
+              72 kg → 60 kg • Objetivo: Definição
+            </div>
+            <blockquote class="mt-5 font-serif italic text-xl sm:text-2xl text-navy leading-snug">
+              "Minha evolução foi surreal: corpo mais firme, força aumentando e autoestima em alta. Ter alguém que entende e guia faz toda a diferença."
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- João Machado -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div class="font-display text-5xl sm:text-6xl text-crimson leading-none">+8 kg</div>
+              <span class="font-mono text-[10px] uppercase bg-navy text-paper px-2 py-0.5 rounded-sm">3 meses</span>
+            </div>
+            <div class="mt-3 font-mono text-xs uppercase tracking-wider font-bold text-navy">
+              João Machado <span class="font-normal text-navy/65">• Semestral</span>
+            </div>
+            <div class="mt-1 font-mono text-[11px] text-navy/70">
+              68 kg → 76 kg • Objetivo: Massa magra
+            </div>
+            <blockquote class="mt-5 font-serif italic text-xl sm:text-2xl text-navy leading-snug">
+              "Esses protocolos mudaram tudo. Mais forte, com muito mais disposição e vendo resultado real. O acompanhamento faz a diferença."
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- Mariana Mendes -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div class="font-display text-5xl sm:text-6xl text-crimson leading-none">+40%</div>
+              <span class="font-mono text-[10px] uppercase bg-navy text-paper px-2 py-0.5 rounded-sm">2 meses</span>
+            </div>
+            <div class="mt-3 font-mono text-xs uppercase tracking-wider font-bold text-navy">
+              Mariana Mendes <span class="font-normal text-navy/65">• Mensal</span>
+            </div>
+            <div class="mt-1 font-mono text-[11px] text-navy/70">
+              Supino 30 kg → 42 kg • Objetivo: Força
+            </div>
+            <blockquote class="mt-5 font-serif italic text-xl sm:text-2xl text-navy leading-snug">
+              "Senti uma diferença enorme: muito mais definida, rendendo mais e evoluindo nas cargas. Cada exercício tem um motivo claro."
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PLANOS E VALORES (GRADE EDITORIAL DE REVISTA)
+  ========================================================== -->
+  <section id="planos" class="bg-paper-editorial py-16 sm:py-24 border-b-2 border-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="inline-block bg-crimson text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+            ★ Planos da Consultoria
+          </span>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase text-navy leading-none">
+            ESCOLHA SEU <span class="text-crimson">CICLO</span>
+          </h2>
+        </div>
+        <p class="text-navy/80 max-w-md text-sm sm:text-base leading-relaxed">
+          Quanto mais longo o acompanhamento, mais fundo a gente vai na periodização — e menor fica o valor por mês. Sem contrato escondido e sem taxa surpresa.
+        </p>
+      </div>
+
+      <!-- Grade Unificada com Bordas Editoriais Fortes -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 border-2 border-navy rounded-md overflow-hidden bg-paper shadow-collage-navy">
+
+        <!-- MENSAL -->
+        <div class="p-6 sm:p-7 flex flex-col justify-between border-b-2 md:border-r-2 xl:border-b-0 border-navy">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-navy/60">Entrada</div>
+            <h3 class="font-display text-3xl uppercase text-navy mt-1">MENSAL</h3>
+            <div class="mt-4 pb-4 border-b border-navy/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-navy">R$150</span>
+                <span class="font-mono text-xs text-navy/70">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-navy/65 mt-1.5 uppercase">Total R$150 • 1 mês</div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-navy/85">
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Avaliação inicial completa (anamnese)</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Treino 100% individual no aplicativo</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Suporte direto comigo no WhatsApp</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Ajuste mensal do treino</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Mensal')" class="mt-8 w-full py-3.5 px-4 rounded-md border-2 border-navy text-navy hover:bg-navy hover:text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors">
+            Quero o Mensal
+          </button>
+        </div>
+
+        <!-- TRIMESTRAL (DESTAQUE EDITORIAL EM AZUL-MARINHO + CARIMBO VERMELHO) -->
+        <div class="bg-navy text-paper p-6 sm:p-7 flex flex-col justify-between border-b-2 xl:border-b-0 xl:border-r-2 border-navy relative">
+          <div>
+            <div class="inline-block bg-crimson text-paper font-mono text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-sm mb-3">
+              ★ Mais Escolhido
+            </div>
+            <h3 class="font-display text-3xl uppercase text-paper">TRIMESTRAL</h3>
+            <div class="font-serif italic text-paper/80 text-lg">Melhor custo-benefício</div>
+            <div class="mt-4 pb-4 border-b border-paper/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-paper">R$135</span>
+                <span class="font-mono text-xs text-paper/75">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-paper/80 mt-1.5 uppercase">Total R$405 • 3 meses</div>
+              <div class="font-mono text-[10px] text-paper bg-crimson/90 inline-block px-2 py-0.5 rounded-sm mt-2 uppercase">
+                Economia de R$45 (-10%)
+              </div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-paper/90">
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span><strong>Tudo do plano Mensal</strong></span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span>Auditoria de vídeo da sua execução</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span>Ajuste de protocolo a cada 45 dias</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span>Relatórios detalhados de evolução</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Trimestral')" class="mt-8 w-full py-3.5 px-4 rounded-md bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors shadow-md">
+            Quero o Trimestral →
+          </button>
+        </div>
+
+        <!-- SEMESTRAL -->
+        <div class="p-6 sm:p-7 flex flex-col justify-between border-b-2 md:border-b-0 md:border-r-2 border-navy">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-navy/60">Construção completa</div>
+            <h3 class="font-display text-3xl uppercase text-navy mt-1">SEMESTRAL</h3>
+            <div class="mt-4 pb-4 border-b border-navy/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-navy">R$120</span>
+                <span class="font-mono text-xs text-navy/70">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-navy/65 mt-1.5 uppercase">Total R$720 • 6 meses</div>
+              <div class="font-mono text-[10px] text-navy bg-navy/10 font-bold inline-block px-2 py-0.5 rounded-sm mt-2 uppercase">
+                Economia de R$180 (-20%)
+              </div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-navy/85">
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span><strong>Tudo do plano Trimestral</strong></span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Chamada de vídeo mensal de alinhamento</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Prioridade no atendimento</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Semestral')" class="mt-8 w-full py-3.5 px-4 rounded-md border-2 border-navy text-navy hover:bg-navy hover:text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors">
+            Quero o Semestral
+          </button>
+        </div>
+
+        <!-- ANUAL -->
+        <div class="p-6 sm:p-7 flex flex-col justify-between bg-paper-warm/50">
+          <div>
+            <div class="inline-block bg-navy text-paper font-mono text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-sm mb-2">
+              Menor valor / mês
+            </div>
+            <h3 class="font-display text-3xl uppercase text-navy">ANUAL</h3>
+            <div class="mt-4 pb-4 border-b border-navy/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-navy">R$100</span>
+                <span class="font-mono text-xs text-navy/70">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-navy/65 mt-1.5 uppercase">Total R$1.200 • 12 meses</div>
+              <div class="font-mono text-[10px] text-crimson bg-crimson/10 font-bold inline-block px-2 py-0.5 rounded-sm mt-2 uppercase">
+                Economia de R$600 (-33%)
+              </div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-navy/85">
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span><strong>Tudo do plano Semestral</strong></span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Reavaliação trimestral completa</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Ciclo anual inteiro planejado</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Anual')" class="mt-8 w-full py-3.5 px-4 rounded-md border-2 border-navy text-navy hover:bg-navy hover:text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors">
+            Quero o Anual
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Notas de Pagamento e Escopo -->
+      <div class="mt-6 font-mono text-[11px] uppercase tracking-wider text-navy/65 space-y-1">
+        <p>Pagamento via Pix, Cartão de Crédito ou Transferência • O valor total de cada ciclo aparece logo abaixo da parcela mensal equivalente.</p>
+        <p>Consultoria 100% focada em treinamento físico. Prescrição de dieta e suplementação são atribuições exclusivas de nutricionista.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SOBRE O LUKAS (PERFIL EDITORIAL DE REVISTA)
+  ========================================================== -->
+  <section id="sobre" class="bg-paper py-16 sm:py-24 border-b-2 border-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+        <!-- Foto P&B estilo editorial com fita vermelha -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-navy p-3 rounded-md shadow-collage-crimson -rotate-1">
+            <div class="absolute -top-3 right-8 w-24 h-6 bg-crimson rotate-3 rounded-sm"></div>
+            <div class="aspect-[4/5] overflow-hidden rounded-sm bg-navy-dark">
+              <!--
+                TROQUE O SRC ABAIXO PELA SUA FOTO ATENDENDO/TREINANDO
+              -->
+              <img
+                src="https://placehold.co/800x1000/06233B/F7F4EE?text=FOTO+LUKAS+P%26B%0A(Atendendo+na+Academia)"
+                onerror="this.src='https://placehold.co/800x1000/0A385C/F7F4EE?text=Lukas+Capetinga'"
+                alt="Lukas Capetinga acompanhando aluno"
+                class="w-full h-full object-cover grayscale contrast-110"
+              >
+            </div>
+            <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-paper/85">
+              <span>Lukas Capetinga</span>
+              <span>CREF 217730-G/SP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Texto Editorial Direto -->
+        <div class="lg:col-span-7 space-y-5">
+          <span class="inline-block bg-navy text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">
+            ★ Quem vai montar seu treino
+          </span>
+
+          <h2 class="font-display text-5xl sm:text-6xl uppercase text-navy leading-none">
+            LUKAS CAPETINGA
+          </h2>
+
+          <p class="font-serif italic text-2xl sm:text-3xl text-crimson leading-snug">
+            Educador Físico, especialista em hipertrofia e zero paciência para terrorismo fitness.
+          </p>
+
+          <div class="space-y-4 text-navy/85 text-base sm:text-lg leading-relaxed">
+            <p>
+              São mais de <strong>10 anos de prática real</strong> ajudando pessoas comuns — que trabalham o dia inteiro, têm vida social e não querem viver presas em marmita — a construir um físico mais forte, definido e sem dores.
+            </p>
+            <p>
+              Meu trabalho é simples e técnico: pegar o seu histórico, suas limitações articulares e o tempo que você realmente tem disponível, e transformar isso em um protocolo claro, progressivo e fácil de executar no app.
+            </p>
+          </div>
+
+          <div class="pt-5 border-t-2 border-navy grid grid-cols-2 sm:grid-cols-4 gap-4 font-mono">
+            <div>
+              <div class="font-display text-3xl text-navy">10+</div>
+              <div class="text-[10px] uppercase text-navy/65">Anos de campo</div>
+            </div>
+            <div>
+              <div class="font-display text-3xl text-crimson">500+</div>
+              <div class="text-[10px] uppercase text-navy/65">Alunos guiados</div>
+            </div>
+            <div>
+              <div class="font-display text-3xl text-navy">ONLINE</div>
+              <div class="text-[10px] uppercase text-navy/65">Todo o Brasil</div>
+            </div>
+            <div>
+              <div class="font-display text-3xl text-crimson">CREF</div>
+              <div class="text-[10px] uppercase text-navy/65">217730-G/SP</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MONTE SEU RESUMO E CHAME NO WHATSAPP (ESTILO FOLHA DE CADERNO)
+       Zero "processo seletivo" ou "candidato" — direto ao ponto!
+  ========================================================== -->
+  <section id="comecar" class="bg-navy-mosaic text-paper py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Esquerda: Escolhas Rápidas -->
+        <div class="lg:col-span-7 space-y-7">
+          <div>
+            <span class="inline-block bg-crimson text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+              ★ Comece Agora
+            </span>
+            <h2 class="font-display text-4xl sm:text-6xl uppercase leading-[0.95] text-paper">
+              MONTE SEU RESUMO<br>
+              <span class="font-serif italic lowercase font-normal text-paper/90 text-4xl sm:text-6xl">
+                e me chama no WhatsApp
+              </span>
+            </h2>
+            <p class="mt-4 text-paper/85 text-base leading-relaxed max-w-xl">
+              Selecione as opções abaixo em 30 segundos. Sua ficha já sai pronta para enviar direto no meu WhatsApp pra gente alinhar o seu início — sem enrolação.
+            </p>
+          </div>
+
+          <!-- 01 Objetivo -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              01 • Qual o seu objetivo principal? <span class="text-crimson-light">*</span>
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="objetivo">
+              <button type="button" data-value="Hipertrofia" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Hipertrofia
+              </button>
+              <button type="button" data-value="Emagrecimento e definição" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Emagrecimento e definição
+              </button>
+              <button type="button" data-value="Recomposição corporal" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Recomposição corporal
+              </button>
+              <button type="button" data-value="Força e performance" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Força e performance
+              </button>
+            </div>
+          </div>
+
+          <!-- 02 Nível -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              02 • Qual o seu nível hoje? <span class="text-crimson-light">*</span>
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="nivel">
+              <button type="button" data-value="Iniciante" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Iniciante
+              </button>
+              <button type="button" data-value="Intermediário" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Intermediário
+              </button>
+              <button type="button" data-value="Avançado" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Avançado
+              </button>
+            </div>
+          </div>
+
+          <!-- 03 Local -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              03 • Onde você treina? <span class="text-crimson-light">*</span>
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="local">
+              <button type="button" data-value="Academia" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Academia
+              </button>
+              <button type="button" data-value="Em casa / condomínio" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Em casa / condomínio
+              </button>
+              <button type="button" data-value="Ainda vou começar" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Ainda vou começar
+              </button>
+            </div>
+          </div>
+
+          <!-- 04 Plano -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              04 • Plano de interesse (opcional)
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="plano">
+              <button type="button" data-value="Mensal" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Mensal
+              </button>
+              <button type="button" data-value="Trimestral" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Trimestral
+              </button>
+              <button type="button" data-value="Semestral" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Semestral
+              </button>
+              <button type="button" data-value="Anual" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Anual
+              </button>
+              <button type="button" data-value="Ainda estou decidindo" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Ainda estou decidindo
+              </button>
+            </div>
+          </div>
+
+          <!-- 05 Nome -->
+          <div class="space-y-2">
+            <label for="aluno-nome" class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              05 • Seu nome <span class="text-crimson-light">*</span>
+            </label>
+            <input
+              id="aluno-nome"
+              type="text"
+              placeholder="Digite seu nome..."
+              autocomplete="name"
+              class="w-full max-w-md px-4 py-3.5 rounded-md border-2 border-paper/40 bg-paper text-navy placeholder:text-navy/45 focus:outline-none focus:border-crimson text-base font-medium"
+            >
+          </div>
+        </div>
+
+        <!-- Direita: Folha de Caderno Pautada com Clipe (Resumo ao Vivo) -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="relative bg-notebook text-navy rounded-md border-2 border-paper p-6 sm:p-8 shadow-collage-crimson">
+            <!-- Linha vermelha de margem esquerda do caderno -->
+            <div class="absolute top-0 bottom-0 left-7 w-px bg-crimson/35" aria-hidden="true"></div>
+
+            <!-- Clipe de papel SVG decorativo no topo -->
+            <svg class="absolute -top-5 right-7 w-10 h-12 text-crimson drop-shadow" viewBox="0 0 40 50" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M12 18 V36 C12 42 28 42 28 36 V12 C28 5 16 5 16 12 V32 C16 36 24 36 24 32 V16"/>
+            </svg>
+
+            <div class="pl-5 relative">
+              <div class="flex items-start justify-between border-b-2 border-navy pb-3">
+                <div>
+                  <h3 class="font-display text-2xl sm:text-3xl uppercase text-navy leading-none">SEU RESUMO</h3>
+                  <p class="font-serif italic text-lg text-crimson mt-0.5">Consultoria Lukas Capetinga</p>
+                </div>
+                <span id="ready-stamp" class="hidden border-2 border-crimson text-crimson font-display text-xs uppercase tracking-widest px-2 py-0.5 rounded-sm rotate-6">
+                  PRONTO ★
+                </span>
+              </div>
+
+              <!-- Dados preenchidos ao vivo -->
+              <dl class="mt-4 divide-y divide-navy/15 font-mono text-xs">
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Nome</dt>
+                  <dd id="out-nome" class="text-right text-navy/45 italic">preencher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Objetivo</dt>
+                  <dd id="out-objetivo" class="text-right text-navy/45 italic">escolher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Nível</dt>
+                  <dd id="out-nivel" class="text-right text-navy/45 italic">escolher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Local</dt>
+                  <dd id="out-local" class="text-right text-navy/45 italic">escolher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Plano</dt>
+                  <dd id="out-plano" class="text-right text-navy/75">a definir</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Personal</dt>
+                  <dd class="text-right text-navy font-bold">Lukas Capetinga</dd>
+                </div>
+              </dl>
+
+              <!-- Barra de progresso simples -->
+              <div class="mt-5">
+                <div class="flex justify-between font-mono text-[10px] uppercase tracking-wider text-navy/70 mb-1.5">
+                  <span id="progress-label">0 de 4 itens obrigatórios</span>
+                  <span id="progress-pct">0%</span>
+                </div>
+                <div class="w-full h-2 bg-navy/15 rounded-sm overflow-hidden">
+                  <div id="progress-fill" class="h-full bg-crimson transition-all duration-300 w-0"></div>
+                </div>
+              </div>
+
+              <!-- Mensagem de validação inline (sem alert) -->
+              <div id="validation-msg" class="hidden mt-4 p-3 rounded-md bg-crimson/10 border border-crimson text-crimson font-mono text-xs font-bold">
+                Falta preencher objetivo, nível, local ou seu nome pra montar a mensagem.
+              </div>
+
+              <!-- Botão WhatsApp -->
+              <button
+                id="send-whatsapp"
+                type="button"
+                class="mt-6 w-full py-4 px-5 rounded-md bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-xs sm:text-sm uppercase tracking-widest transition-colors shadow-md flex items-center justify-center gap-2"
+              >
+                <span>Enviar no WhatsApp</span>
+                <span aria-hidden="true">→</span>
+              </button>
+
+              <p class="mt-3 text-center font-mono text-[10px] uppercase tracking-wider text-navy/60">
+                Abre direto no WhatsApp com a mensagem pronta.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DÚVIDAS FREQUENTES (ESTILO Q&A DE REVISTA)
+  ========================================================== -->
+  <section id="faq" class="bg-paper-editorial py-16 sm:py-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="inline-block bg-navy text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+          ★ Sem Dúvidas
+        </span>
+        <h2 class="font-display text-4xl sm:text-5xl uppercase text-navy leading-none">
+          PERGUNTAS FREQUENTES
+        </h2>
+      </div>
+
+      <div class="border-t-2 border-navy divide-y-2 divide-navy">
+        <!-- FAQ 1 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">01.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                Preciso treinar 6 dias por semana pra ter resultado?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Não. O treino é montado pro número de dias que realmente cabe na sua agenda (3, 4 ou 5x na semana), em sessões objetivas de 45 a 60 minutos. Constância num plano possível sempre ganha de uma ficha maluca que você abandona em 15 dias.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">02.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                Como recebo meu treino e tiro dúvidas de execução?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Tudo fica no aplicativo oficial com vídeo de cada exercício, séries, repetições e tempo de descanso. Qualquer dúvida você me chama no WhatsApp — e a partir do plano Trimestral, fazemos auditoria de vídeo da sua execução.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">03.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                Sou iniciante ou estou parado faz tempo. Dá pra começar?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Totalmente. Começar com orientação certa evita perder meses repetindo ficha genérica, protege suas articulações e te ensina a treinar com confiança desde a primeira semana.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">04.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                A consultoria inclui dieta ou suplementação?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Não. Por ética e legislação profissional, a consultoria é exclusivamente de treinamento físico. Plano alimentar e suplementação são atribuições exclusivas de nutricionista.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       RODAPÉ EDITORIAL (ASSINATURA DOS SEUS POSTS)
+  ========================================================== -->
+  <footer class="bg-navy-dark text-paper border-t-4 border-crimson py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 font-mono text-xs uppercase tracking-widest text-paper/80">
+        <span>Consultoria Online</span>
+        <span class="font-display text-xl tracking-wider text-paper">LUKAS CAPETINGA PERSONAL</span>
+        <span>Musculação & Evolução</span>
+      </div>
+      <div class="mt-6 pt-5 border-t border-paper/15 flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-[11px] text-paper/60">
+        <span>@lukascapetinga.personal • CREF 217730-G/SP</span>
+        <div class="flex items-center gap-4">
+          <a href="https://instagram.com/lukascapetinga.personal" target="_blank" rel="noopener noreferrer" class="hover:text-paper underline underline-offset-4">
+            Instagram
+          </a>
+          <a href="#topo" class="hover:text-paper underline underline-offset-4">
+            Topo ↑
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       JAVASCRIPT: FICHA INTERATIVA, PLANOS, FAQ E MENU MOBILE
+  ========================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // =====================================================
+      // COLOQUE SEU WHATSAPP REAL AQUI (55 + DDD + NÚMERO)
+      // =====================================================
+      const WHATSAPP_NUMBER = '5511999999999';
+
+      const state = {
+        objetivo: '',
+        nivel: '',
+        local: '',
+        plano: '',
+        nome: ''
+      };
+
+      const outNome = document.getElementById('out-nome');
+      const outObjetivo = document.getElementById('out-objetivo');
+      const outNivel = document.getElementById('out-nivel');
+      const outLocal = document.getElementById('out-local');
+      const outPlano = document.getElementById('out-plano');
+      const progressLabel = document.getElementById('progress-label');
+      const progressPct = document.getElementById('progress-pct');
+      const progressFill = document.getElementById('progress-fill');
+      const readyStamp = document.getElementById('ready-stamp');
+      const validationMsg = document.getElementById('validation-msg');
+      const inputNome = document.getElementById('aluno-nome');
+      const sendBtn = document.getElementById('send-whatsapp');
+
+      // Atualiza visualmente a folha de caderno ao vivo
+      function renderSummary() {
+        try {
+          writeField(outNome, state.nome, 'preencher...');
+          writeField(outObjetivo, state.objetivo, 'escolher...');
+          writeField(outNivel, state.nivel, 'escolher...');
+          writeField(outLocal, state.local, 'escolher...');
+          writeField(outPlano, state.plano, 'a definir');
+
+          const filled = [
+            state.objetivo,
+            state.nivel,
+            state.local,
+            state.nome.trim()
+          ].filter(Boolean).length;
+
+          const pct = Math.round((filled / 4) * 100);
+          progressLabel.textContent = `${filled} de 4 itens obrigatórios`;
+          progressPct.textContent = `${pct}%`;
+          progressFill.style.width = `${pct}%`;
+
+          if (filled === 4) {
+            readyStamp.classList.remove('hidden');
+            validationMsg.classList.add('hidden');
+          } else {
+            readyStamp.classList.add('hidden');
+          }
+        } catch (err) {
+          console.error('Erro ao atualizar resumo:', err);
+        }
+      }
+
+      function writeField(el, value, fallback) {
+        if (!el) return;
+        if (value && value.trim()) {
+          el.textContent = value.trim();
+          el.classList.remove('text-navy/45', 'italic');
+          el.classList.add('text-navy', 'font-bold');
+        } else {
+          el.textContent = fallback;
+          el.classList.remove('text-navy', 'font-bold');
+          el.classList.add('text-navy/45', 'italic');
+        }
+      }
+
+      function highlightButton(groupName, selectedValue) {
+        const group = document.querySelector(`[data-group="${groupName}"]`);
+        if (!group) return;
+        group.querySelectorAll('.opt-btn').forEach((btn) => {
+          const active = btn.dataset.value === selectedValue;
+          if (active) {
+            btn.classList.remove('bg-navy-dark/70', 'border-paper/30', 'text-paper');
+            btn.classList.add('bg-crimson', 'border-paper', 'text-paper', 'font-bold');
+          } else {
+            btn.classList.remove('bg-crimson', 'border-paper', 'font-bold');
+            btn.classList.add('bg-navy-dark/70', 'border-paper/30', 'text-paper');
+          }
+        });
+      }
+
+      // Bind dos grupos de botões
+      document.querySelectorAll('[data-group]').forEach((group) => {
+        const groupName = group.dataset.group;
+        group.querySelectorAll('.opt-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state[groupName] = btn.dataset.value;
+            highlightButton(groupName, btn.dataset.value);
+            renderSummary();
+          });
+        });
+      });
+
+      // Bind do campo de nome
+      if (inputNome) {
+        inputNome.addEventListener('input', (e) => {
+          state.nome = e.target.value;
+          renderSummary();
+        });
+      }
+
+      // Clique em qualquer botão de plano lá em cima já pré-seleciona e rola pra ficha
+      window.choosePlan = function (planName) {
+        state.plano = planName;
+        highlightButton('plano', planName);
+        renderSummary();
+        const target = document.getElementById('comecar');
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+
+      // Envio pro WhatsApp com mensagem limpa e humana
+      if (sendBtn) {
+        sendBtn.addEventListener('click', () => {
+          const valid =
+            state.objetivo &&
+            state.nivel &&
+            state.local &&
+            state.nome.trim().length > 0;
+
+          if (!valid) {
+            validationMsg.classList.remove('hidden');
+            validationMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            return;
+          }
+
+          const planoTexto = state.plano || 'Ainda vou definir';
+          const texto =
+            `Oi, Lukas! Vim pelo seu site e montei meu resumo:\n\n` +
+            `• Nome: ${state.nome.trim()}\n` +
+            `• Objetivo: ${state.objetivo}\n` +
+            `• Nível: ${state.nivel}\n` +
+            `• Onde treino: ${state.local}\n` +
+            `• Plano de interesse: ${planoTexto}\n\n` +
+            `Quero saber como fazemos pra começar na consultoria!`;
+
+          window.open(
+            `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(texto)}`,
+            '_blank',
+            'noopener,noreferrer'
+          );
+        });
+      }
+
+      // Menu mobile
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+        });
+      }
+
+      // FAQ acordeão
+      document.querySelectorAll('.faq-row').forEach((row) => {
+        const btn = row.querySelector('.faq-btn');
+        const body = row.querySelector('.faq-body');
+        const plus = row.querySelector('.faq-plus');
+        if (!btn || !body || !plus) return;
+
+        btn.addEventListener('click', () => {
+          const opening = body.classList.contains('hidden');
+          document.querySelectorAll('.faq-row').forEach((other) => {
+            other.querySelector('.faq-body')?.classList.add('hidden');
+            const p = other.querySelector('.faq-plus');
+            if (p) p.textContent = '+';
+          });
+          if (opening) {
+            body.classList.remove('hidden');
+            plus.textContent = '−';
+          }
+        });
+      });
+
+      window.addEventListener('load', renderSummary);
+    })();
+  </script>
+</body>
+</html>
