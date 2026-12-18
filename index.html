@@ -1,1640 +1,1326 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultoria de Musculação Online | Lukas Capetinga</title>
+  <meta name="description" content="Consultoria de musculação online com Lukas Capetinga (CREF 217730-G/SP): treino personalizado, correção de execução por vídeo e periodização real.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0A385C">
+  <link rel="canonical" href="https://lukascapetinga.com.br/">
+  <link rel="icon" href="images/favicon_preto/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon_preto/apple-touch-icon.png">
 
-<!-- Black Friday: ativa o hotsite somente em 27/11/2026, 00:00–23:59 (Brasília, UTC−3, sem horário de verão).
-     Roda antes do CSS para não piscar o layout normal. Pré-visualização: ?bf=preview -->
-<script>
-  (function(){
-    var INICIO=Date.UTC(2026,10,27,3,0,0);   // 27/11/2026 00:00 BRT
-    var FIM=Date.UTC(2026,10,28,3,0,0);      // 28/11/2026 00:00 BRT
-    var preview=/[?&]bf=preview(&|$)/.test(location.search);
-    function noPeriodo(t){return t>=INICIO&&t<FIM;}
-    window.BF={inicio:INICIO,fim:FIM,preview:preview,
-      ativo:function(){return preview||noPeriodo(Date.now());}};
-    if(window.BF.ativo())document.documentElement.classList.add('bf');
-  })();
-</script>
+  <link rel="stylesheet" href="tailwind.identity.css">
 
-<!-- Microsoft Clarity -->
-<script type="text/javascript">
-  (function(c,l,a,r,i,t,y){
-    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-  })(window, document, "clarity", "script", "xlhkn67v7l");
-</script>
+  <!-- Google Fonts: Tipografia Editorial dos Carrosséis (Condensed Display + Serif Itálica + Mono + Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-<!-- Primary Meta -->
-<title>Consultoria de Musculação Online | Lukas Capetinga · Arquitetura Corporal</title>
-<meta name="description" content="Consultoria de musculação online com Lukas Capetinga (CREF 217730-G/SP): treino personalizado, correção de execução por vídeo e periodização calculada. A partir de R$100/mês. 10 vagas/mês — aplique agora." />
-<meta name="keywords" content="consultoria de musculação online, treino personalizado online, consultoria fitness, hipertrofia, periodização de treino, personal trainer online, emagrecimento, Lukas Capetinga, personal online São Paulo, arquitetura corporal" />
-<meta name="author" content="Lukas Capetinga" />
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-<meta name="theme-color" content="#050505" />
-<meta name="geo.region" content="BR-SP" />
-<meta name="geo.placename" content="São Paulo" />
-<link rel="canonical" href="https://lukascapetinga.com.br/" />
-
-<!-- Favicons -->
-<link rel="icon" href="https://lukascapetinga.com.br/images/favicon_preto/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="32x32" href="https://lukascapetinga.com.br/images/favicon_preto/favicon-32x32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="https://lukascapetinga.com.br/images/favicon_preto/favicon-16x16.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="https://lukascapetinga.com.br/images/favicon_preto/apple-touch-icon.png" />
-<link rel="manifest" href="https://lukascapetinga.com.br/images/favicon_preto/site.webmanifest" />
-
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:site_name" content="Lukas Capetinga — Arquitetura Corporal" />
-<meta property="og:url" content="https://lukascapetinga.com.br/" />
-<meta property="og:title" content="Consultoria de Musculação Online | Lukas Capetinga · Arquitetura Corporal" />
-<meta property="og:description" content="Corpo não se ganha. Se projeta. Treino personalizado, correção de execução por vídeo e periodização calculada com Lukas Capetinga (CREF 217730-G/SP). 10 vagas por mês." />
-<meta property="og:image" content="https://lukascapetinga.com.br/images/lukas/Lucas.jpeg" />
-<meta property="og:image:width" content="1285" />
-<meta property="og:image:height" content="1286" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:alt" content="Lukas Capetinga, educador físico e especialista em hipertrofia" />
-
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Consultoria de Musculação Online | Lukas Capetinga · Arquitetura Corporal" />
-<meta name="twitter:description" content="Corpo não se ganha. Se projeta. Treino personalizado, correção de execução por vídeo e periodização calculada com Lukas Capetinga (CREF 217730-G/SP). 10 vagas por mês." />
-<meta name="twitter:image" content="https://lukascapetinga.com.br/images/lukas/Lucas.jpeg" />
-
-<link rel="preload" as="image" href="images/lukas/Lucas.jpeg" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<style>
-  :root{
-    --preto:#050505;
-    --carvao:#0D0C0B;
-    --grafite:#141210;
-    --areia:#D9C2B0;
-    --areia-dim:rgba(217,194,176,0.68);
-    --bronze:#9C7A58;
-    --osso:#F4EFE9;
-    --texto:rgba(244,239,233,0.68);
-    --texto-2:#9C9690;
-    --linha:rgba(217,194,176,0.15);
-    --linha-suave:rgba(244,239,233,0.07);
-    --maxw:1200px;
-  }
-
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    background:var(--preto);
-    color:var(--osso);
-    font-family:'Instrument Sans',sans-serif;
-    font-weight:400;
-    line-height:1.7;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  img{max-width:100%}
-
-  /* ---------- Tipografia ---------- */
-  h1,h2,h3{
-    font-family:'Big Shoulders Display',sans-serif;
-    text-transform:uppercase;
-    font-weight:900;
-    line-height:.94;
-    letter-spacing:.5px;
-    color:var(--osso);
-  }
-  h4{font-family:'Instrument Sans',sans-serif;font-weight:600;color:var(--osso);line-height:1.3}
-  p{color:var(--texto)}
-  a{color:inherit;text-decoration:none}
-
-  .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
-    text-transform:uppercase;
-    font-size:11px;
-    letter-spacing:3px;
-    color:var(--areia);
-    display:inline-flex;
-    align-items:center;
-    gap:12px;
-  }
-  .eyebrow::before{content:"";width:28px;height:1px;background:var(--areia);opacity:.7}
-  .mono{font-family:'IBM Plex Mono',monospace;letter-spacing:1px}
-  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-  .skip-link{
-    position:absolute;left:-9999px;top:0;z-index:100;
-    background:var(--areia);color:var(--preto);
-    font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:14px;
-    padding:14px 22px;border-radius:0 0 2px 0;text-transform:uppercase;letter-spacing:1px;
-  }
-  .skip-link:focus{left:0}
-  a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--areia);outline-offset:3px}
-
-  /* ---------- Layout ---------- */
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
-  .band{padding:110px 0;border-top:1px solid var(--linha)}
-  .sec-head{max-width:64ch;margin-bottom:56px}
-  .sec-head h2{font-size:clamp(2.6rem,6vw,4.6rem);margin:16px 0 0}
-  .sec-head p{margin-top:18px;font-size:1.06rem;max-width:56ch}
-
-  /* ---------- Botões ---------- */
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:12px;
-    font-family:'Instrument Sans',sans-serif;font-weight:600;
-    text-transform:uppercase;letter-spacing:1.5px;font-size:13px;
-    padding:18px 32px;border-radius:2px;cursor:pointer;border:1px solid var(--areia);
-    background:var(--areia);color:var(--preto);
-    transition:background .25s ease,color .25s ease,transform .2s ease;
-  }
-  .btn:hover{background:transparent;color:var(--areia)}
-  .btn:focus-visible{outline:2px solid var(--osso);outline-offset:3px}
-  .btn .arw{font-family:'IBM Plex Mono',monospace;font-weight:400}
-  .btn-ghost{background:transparent;color:var(--areia);border:1px solid var(--linha)}
-  .btn-ghost:hover{background:var(--areia);color:var(--preto);border-color:var(--areia)}
-
-  /* ---------- Faixa de vagas ---------- */
-  .strip{
-    border-bottom:1px solid var(--linha);
-    background:linear-gradient(90deg,var(--preto),var(--grafite),var(--preto));
-    text-align:center;
-    padding:10px 16px;
-    font-family:'IBM Plex Mono',monospace;
-    font-size:11px;letter-spacing:2.5px;text-transform:uppercase;
-    color:var(--areia-dim);
-  }
-  .strip strong{color:var(--areia);font-weight:500}
-
-  /* ---------- Nav ---------- */
-  header.nav{
-    position:sticky;top:0;z-index:60;
-    background:rgba(5,5,5,0.85);
-    backdrop-filter:blur(14px);
-    border-bottom:1px solid var(--linha);
-  }
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:76px}
-  .brand{
-    font-family:'Big Shoulders Display',sans-serif;font-weight:800;text-transform:uppercase;
-    letter-spacing:1.5px;font-size:20px;color:var(--osso);display:flex;align-items:center;gap:12px;line-height:1;
-  }
-  .brand .dot{width:8px;height:8px;background:var(--areia);flex-shrink:0}
-  .brand small{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--areia);font-weight:400;display:block;margin-top:4px}
-  .nav-links{display:flex;align-items:center;gap:32px}
-  .nav-links a{
-    font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;
-    letter-spacing:2px;color:var(--texto);transition:color .2s;
-  }
-  .nav-links a:hover,.nav-links a:focus-visible{color:var(--areia);text-decoration:underline;text-underline-offset:6px}
-  .nav-cta{font-family:'Instrument Sans';font-weight:600;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;
-    color:var(--preto);background:var(--areia);padding:12px 20px;border-radius:2px;transition:background .25s,color .25s;border:1px solid var(--areia)}
-  .nav-cta:hover{background:transparent;color:var(--areia)}
-  .burger{display:none;background:none;border:1px solid var(--linha);color:var(--osso);width:44px;height:44px;border-radius:2px;cursor:pointer;font-size:18px}
-  .mobile-menu{display:none;flex-direction:column;border-bottom:1px solid var(--linha);background:var(--carvao)}
-  .mobile-menu a{padding:16px 28px;border-top:1px solid var(--linha-suave);font-family:'IBM Plex Mono';font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--texto)}
-
-  /* ---------- Duotone (assinatura fotográfica) ---------- */
-  .duo{position:relative;overflow:hidden;background:var(--preto)}
-  .duo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.08) brightness(.92)}
-  .duo::after{
-    content:"";position:absolute;inset:0;
-    background:linear-gradient(160deg,var(--areia) 0%,var(--bronze) 100%);
-    mix-blend-mode:multiply;
-  }
-
-  /* ---------- Hero ---------- */
-  .hero{position:relative;overflow:hidden;padding:80px 0 0}
-  .hero-glow{position:absolute;inset:0;pointer-events:none;
-    background:radial-gradient(ellipse at 72% 30%,rgba(156,122,88,0.14) 0%,transparent 55%)}
-  .hero-stage{position:relative;min-height:640px}
-  .hero-photo{
-    position:absolute;right:0;top:0;
-    width:min(42vw,480px);aspect-ratio:4/5;
-    z-index:1;
-  }
-  .hero-photo .stamp{
-    position:absolute;bottom:16px;left:16px;z-index:2;
-    font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;
-    color:var(--osso);text-transform:uppercase;opacity:.85;
-  }
-  .hero-photo .fade{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,var(--preto) 0%,transparent 40%)}
-  .hero-copy{position:relative;z-index:2;padding-top:26px}
-  .hero h1{
-    font-size:clamp(4rem,13.5vw,11.5rem);
-    letter-spacing:1px;
-    margin:22px 0 0;
-  }
-  .hero h1 .l1{display:block}
-  .hero h1 .l2{display:block;color:var(--areia)}
-  .hero .lede{max-width:50ch;margin:34px 0 40px;font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.8}
-  .hero-actions{display:flex;gap:16px;flex-wrap:wrap;padding-bottom:72px}
-
-  /* marquee */
-  .marquee{
-    border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);
-    overflow:hidden;white-space:nowrap;padding:16px 0;
-    background:var(--carvao);
-  }
-  .marquee-track{display:inline-block;animation:marq 32s linear infinite}
-  .marquee span{
-    font-family:'Big Shoulders Display',sans-serif;font-weight:700;text-transform:uppercase;
-    font-size:1.25rem;letter-spacing:2px;color:var(--areia-dim);margin:0 28px;
-  }
-  .marquee span::after{content:"·";margin-left:56px;color:var(--areia)}
-  @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-  /* specs */
-  .spec-row{display:grid;grid-template-columns:repeat(4,1fr)}
-  .spec{padding:28px 24px;border-right:1px solid var(--linha)}
-  .spec:first-child{padding-left:0}
-  .spec:last-child{border-right:none}
-  .spec .k{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;color:var(--areia);text-transform:uppercase}
-  .spec .v{font-family:'Big Shoulders Display';font-weight:800;font-size:2.4rem;letter-spacing:1px;margin-top:6px;text-transform:uppercase;line-height:1}
-  .spec .v a{text-decoration:underline;text-decoration-color:var(--linha);text-underline-offset:6px;transition:color .2s}
-  .spec .v a:hover,.spec .v a:focus-visible{color:var(--areia);text-decoration-color:var(--areia)}
-
-  /* ---------- Treinar x Auditar ---------- */
-  .versus{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha)}
-  .vcol{padding:48px 42px}
-  .vcol:first-child{border-right:1px solid var(--linha)}
-  .vcol .tag{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:3px;text-transform:uppercase;display:block;margin-bottom:8px}
-  .vcol.old .tag{color:var(--texto-2)}
-  .vcol.new .tag{color:var(--areia)}
-  .vcol h3{font-size:3rem;margin-bottom:28px}
-  .vcol.old h3{color:var(--texto-2)}
-  .vlist{list-style:none;display:flex;flex-direction:column;gap:18px}
-  .vlist li{position:relative;padding-left:28px;font-size:.98rem;line-height:1.6}
-  .vcol.old .vlist li{color:var(--texto)}
-  .vcol.old .vlist li::before{content:"\2014";position:absolute;left:0;color:var(--texto-2)}
-  .vcol.new .vlist li{color:var(--osso)}
-  .vcol.new .vlist li::before{content:"+";position:absolute;left:0;color:var(--areia);font-family:'IBM Plex Mono'}
-
-  /* ---------- Método ---------- */
-  .phases{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linha)}
-  .phase{background:var(--preto);padding:38px 30px;position:relative;transition:background .3s}
-  .phase:hover{background:var(--grafite)}
-  .phase .ix{
-    font-family:'Big Shoulders Display';font-weight:900;font-size:3.6rem;line-height:1;
-    color:transparent;-webkit-text-stroke:1px var(--areia-dim);display:block;
-  }
-  .phase h3{font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:1.2rem;margin:26px 0 12px;text-transform:uppercase;letter-spacing:.5px;line-height:1.3}
-  .phase p{font-size:.93rem;line-height:1.65}
-  .phase .meta{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;color:var(--areia-dim);text-transform:uppercase;margin-top:22px;display:block}
-
-  /* ---------- Arquiteto ---------- */
-  .arch{display:grid;grid-template-columns:0.85fr 1fr;gap:64px;align-items:center}
-  .arch-photo{aspect-ratio:4/5;position:relative}
-  .arch-photo .stamp{position:absolute;bottom:16px;left:16px;z-index:2;font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;color:var(--osso);text-transform:uppercase;opacity:.85}
-  .arch-body h2{font-size:clamp(2.6rem,5vw,4.2rem)}
-  .arch-body .role{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:3px;color:var(--areia);text-transform:uppercase;margin:16px 0 28px;display:block}
-  .arch-body p{margin-bottom:20px;font-size:1.02rem}
-  .creds{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:1px solid var(--linha)}
-  .cred{padding:20px 18px 0;border-right:1px solid var(--linha)}
-  .cred:first-child{padding-left:0}
-  .cred:last-child{border-right:none}
-  .cred .n{font-family:'Big Shoulders Display';font-weight:800;font-size:2rem;line-height:1}
-  .cred .l{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:1.5px;color:var(--areia);text-transform:uppercase;margin-top:8px}
-
-  /* ---------- Resultados ---------- */
-  .results{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linha)}
-  .rcard{background:var(--preto);padding:40px 34px;display:flex;flex-direction:column;transition:background .3s}
-  .rcard:hover{background:var(--grafite)}
-  .rcard .delta{font-family:'Big Shoulders Display';font-weight:900;font-size:4.4rem;line-height:1;color:var(--areia)}
-  .rcard .rhead{display:flex;align-items:center;gap:16px;margin:26px 0 6px}
-  .rcard .avatar{width:52px;height:52px;border-radius:50%;flex-shrink:0}
-  .rcard .avatar img{border-radius:50%}
-  .rcard .avatar::after{border-radius:50%}
-  .rcard .who{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--osso)}
-  .rcard .plan-l{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;color:var(--texto-2);text-transform:uppercase;display:block;margin-top:3px}
-  .rcard .data{margin:20px 0;border-top:1px solid var(--linha);padding-top:16px;font-family:'IBM Plex Mono';font-size:11px;letter-spacing:1px;color:var(--texto);line-height:1.9}
-  .rcard .data strong{color:var(--areia);font-weight:500}
-  .rcard blockquote{font-size:.95rem;line-height:1.7;color:var(--texto);font-style:italic;border-left:1px solid var(--linha);padding-left:18px;margin-top:auto}
-
-  /* ---------- Transformações (antes e depois) ---------- */
-  .tf{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha)}
-  .tf:focus-visible{outline:2px solid var(--areia);outline-offset:4px}
-  .tf-card{background:var(--preto);padding:14px 14px 16px;margin:0}
-  .tf-pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-  .tf-img{position:relative;aspect-ratio:1/2;overflow:hidden;background:var(--carvao)}
-  .tf-img img{width:100%;height:100%;object-fit:cover;display:block}
-  .tf-tag{
-    position:absolute;left:8px;bottom:8px;
-    font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;
-    background:rgba(5,5,5,.8);color:var(--osso);padding:5px 9px;
-  }
-  .tf-img.depois .tf-tag{background:var(--areia);color:var(--preto);font-weight:500}
-  .tf-card figcaption{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--texto-2);margin-top:12px}
-  .tf-note{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--texto-2);margin:16px 0 56px}
-
-  /* ---------- Protocolos ---------- */
-  .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha)}
-  .plan{background:var(--preto);padding:38px 30px;display:flex;flex-direction:column;position:relative}
-  .plan.feat{background:var(--grafite);box-shadow:inset 0 3px 0 var(--areia)}
-  .plan .ptag{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--areia);min-height:15px;display:block}
-  .plan h3{font-family:'Big Shoulders Display';font-weight:800;font-size:2rem;text-transform:uppercase;letter-spacing:1px;margin:12px 0 2px}
-  .plan .sub{font-size:.85rem;color:var(--texto-2)}
-  .plan .price{margin:26px 0 2px;font-family:'Big Shoulders Display';font-weight:900;font-size:3rem;letter-spacing:1px;line-height:1}
-  .plan .price small{font-size:1.1rem;font-weight:700;color:var(--texto-2);margin-left:4px;letter-spacing:.5px}
-  .plan .price-eq{font-family:'IBM Plex Mono';font-size:.7rem;letter-spacing:1px;color:var(--areia);display:block;margin-top:10px;text-transform:uppercase}
-  .plan .price-eq s{color:var(--texto-2);margin-left:6px}
-  .plan .price-save{font-family:'IBM Plex Mono';font-size:.66rem;letter-spacing:1px;color:var(--texto-2);display:block;margin-top:4px;text-transform:uppercase}
-  .plan .price-old{font-family:'IBM Plex Mono';font-size:.8rem;letter-spacing:1px;color:var(--texto-2);display:block;margin-top:26px}
-  .plan .price-old + .price{margin-top:4px}
-  .plan ul{list-style:none;margin:26px 0 30px;display:flex;flex-direction:column;gap:13px;flex:1}
-  .plan li{position:relative;padding-left:22px;font-size:.88rem;line-height:1.5;color:var(--texto)}
-  .plan li::before{content:"+";position:absolute;left:0;color:var(--areia);font-family:'IBM Plex Mono'}
-  .plan .btn{width:100%;font-size:12px;padding:15px}
-  .plans-note{margin-top:16px;line-height:1.8;font-family:'IBM Plex Mono';font-size:10px;letter-spacing:1.5px;color:var(--areia);text-transform:uppercase;background:var(--preto)}
-
-  /* ---------- FAQ ---------- */
-  .faq{border-top:1px solid var(--linha)}
-  .qitem{border-bottom:1px solid var(--linha)}
-  .qbtn{width:100%;background:none;border:none;color:var(--osso);text-align:left;cursor:pointer;
-    padding:26px 0;display:flex;justify-content:space-between;align-items:center;gap:24px;
-    font-family:'Instrument Sans';font-weight:600;font-size:1.05rem}
-  .qbtn .ic{font-family:'IBM Plex Mono';color:var(--areia);font-size:1.2rem;flex-shrink:0;transition:transform .3s}
-  .qitem.open .ic{transform:rotate(45deg)}
-  .qans{max-height:0;overflow:hidden;transition:max-height .35s ease}
-  .qans p{padding:0 0 28px;max-width:74ch;font-size:.98rem}
-  .qbtn:focus-visible{outline:2px solid var(--areia);outline-offset:4px}
-
-  /* ---------- Ficha de Projeto (assinatura) ---------- */
-  .apply{position:relative;overflow:hidden}
-  .apply .glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 40%,rgba(156,122,88,0.1) 0%,transparent 60%)}
-  .apply-inner{display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:start;position:relative;z-index:1}
-  .apply h2{font-size:clamp(2.6rem,6vw,4.6rem);max-width:14ch}
-  .apply .lede{margin:22px 0 36px;font-size:1.05rem;max-width:48ch}
-
-  .qz-group{margin-bottom:28px}
-  .qz-label{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--areia);display:block;margin-bottom:12px}
-  .chips{display:flex;flex-wrap:wrap;gap:10px}
-  .chip{
-    font-family:'Instrument Sans';font-size:.88rem;font-weight:500;
-    background:transparent;border:1px solid var(--linha);color:var(--texto);
-    padding:11px 18px;border-radius:2px;cursor:pointer;
-    transition:border-color .2s,color .2s,background .2s;
-  }
-  .chip:hover{border-color:var(--areia-dim);color:var(--osso)}
-  .chip[aria-pressed="true"]{background:var(--areia);color:var(--preto);border-color:var(--areia);font-weight:600}
-  .chip[aria-pressed="true"]::before{content:"✓ ";font-weight:700}
-  .chip:focus-visible{outline:2px solid var(--areia);outline-offset:3px}
-  .qz-field{margin-bottom:28px}
-  .qz-field input{
-    width:100%;background:var(--grafite);border:1px solid var(--linha);color:var(--osso);
-    padding:15px 16px;border-radius:2px;font-family:'Instrument Sans';font-size:.95rem;
-  }
-  .qz-field input:focus{outline:none;border-color:var(--areia)}
-  .qz-field input::placeholder{color:var(--texto-2)}
-
-  .brief{
-    border:1px solid var(--linha);background:var(--carvao);
-    position:relative;padding:38px 34px;
-  }
-  .brief::before{content:"+";position:absolute;top:-8px;left:-7px;font-family:'IBM Plex Mono';color:var(--areia);opacity:.6}
-  .brief::after{content:"+";position:absolute;bottom:-10px;right:-7px;font-family:'IBM Plex Mono';color:var(--areia);opacity:.6}
-  .brief-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--linha);padding-bottom:16px;margin-bottom:22px}
-  .brief-head .t{font-family:'Big Shoulders Display';font-weight:800;font-size:1.5rem;text-transform:uppercase;letter-spacing:1.5px}
-  .brief-head .ref{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;color:var(--areia-dim);text-transform:uppercase}
-  .brief-rows{font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.5px;line-height:2.3;color:var(--texto)}
-  .brief-rows .row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed var(--linha-suave)}
-  .brief-rows .row .k{color:var(--texto-2);text-transform:uppercase;font-size:10px;letter-spacing:1.5px;align-self:center}
-  .brief-rows .row .val{color:var(--areia);text-align:right}
-  .brief-rows .row .val.empty{color:var(--texto-2);opacity:.85}
-  .brief-status{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;color:var(--areia-dim);text-transform:uppercase;margin:20px 0 24px}
-  .brief .btn{width:100%}
-  .brief .btn[disabled]{opacity:.45;cursor:not-allowed}
-  .brief .btn[disabled]:hover{background:var(--areia);color:var(--preto)}
-  .brief-note{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:1.5px;color:var(--texto-2);text-transform:uppercase;margin-top:14px;display:block;text-align:center}
-
-  /* ---------- Footer ---------- */
-  footer{border-top:1px solid var(--linha);padding:64px 0 40px}
-  .foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
-  .foot .brand{margin-bottom:14px}
-  .foot p{font-size:.88rem;max-width:34ch}
-  .foot-links{display:flex;flex-direction:column;gap:12px}
-  .foot-links a{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--texto);transition:color .2s}
-  .foot-links a:hover,.foot-links a:focus-visible{color:var(--areia);text-decoration:underline;text-underline-offset:5px}
-  .foot-selos{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:44px}
-  .selo-txt{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:1.5px;color:var(--texto-2);text-transform:uppercase;max-width:52ch;line-height:1.8}
-  .foot-bottom{margin-top:24px;padding-top:24px;border-top:1px solid var(--linha-suave);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
-    font-family:'IBM Plex Mono';font-size:10px;letter-spacing:1.5px;color:var(--texto-2);text-transform:uppercase}
-
-  /* ---------- WhatsApp flutuante ---------- */
-  .fab{
-    position:fixed;bottom:24px;right:24px;z-index:70;
-    width:56px;height:56px;border-radius:50%;
-    background:var(--areia);color:var(--preto);
-    display:flex;align-items:center;justify-content:center;
-    box-shadow:0 6px 24px rgba(0,0,0,.5);
-    transition:transform .2s ease;
-  }
-  .fab:hover{transform:scale(1.08)}
-  .fab svg{width:26px;height:26px}
-  .fab:focus-visible{outline:2px solid var(--osso);outline-offset:3px}
-
-  /* ---------- Balão de acessibilidade ---------- */
-  .a11y-fab{
-    position:fixed;bottom:24px;left:24px;z-index:80;
-    width:56px;height:56px;border-radius:50%;
-    background:var(--carvao);color:var(--areia);
-    border:1px solid var(--areia);cursor:pointer;
-    display:flex;align-items:center;justify-content:center;
-    box-shadow:0 6px 24px rgba(0,0,0,.5);
-    transition:transform .2s ease;
-  }
-  .a11y-fab:hover{transform:scale(1.08)}
-  .a11y-fab:focus-visible{outline:2px solid var(--osso);outline-offset:3px}
-  .a11y-fab svg{width:30px;height:30px}
-  .a11y-panel{
-    position:fixed;bottom:92px;left:24px;z-index:80;
-    width:min(272px,calc(100vw - 36px));
-    background:var(--carvao);border:1px solid var(--linha);
-    padding:20px;display:none;box-shadow:0 10px 40px rgba(0,0,0,.65);
-  }
-  .a11y-panel.open{display:block}
-  .a11y-title{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--areia);margin-bottom:14px}
-  .a11y-row{display:flex;gap:8px;margin-bottom:10px}
-  .a11y-row:last-child{margin-bottom:0}
-  .a11y-btn{
-    flex:1;background:transparent;border:1px solid var(--linha);color:var(--osso);
-    font-family:'Instrument Sans',sans-serif;font-size:.88rem;font-weight:500;
-    padding:11px 8px;border-radius:2px;cursor:pointer;
-    transition:border-color .2s,background .2s,color .2s;
-  }
-  .a11y-btn:hover{border-color:var(--areia)}
-  .a11y-btn:focus-visible{outline:2px solid var(--areia);outline-offset:2px}
-  .a11y-btn[aria-pressed="true"]{background:var(--areia);color:var(--preto);border-color:var(--areia);font-weight:600}
-  .a11y-btn[aria-pressed="true"]::before{content:"✓ ";font-weight:700}
-  .a11y-escala{font-family:'IBM Plex Mono';font-size:12px;color:var(--osso);min-width:56px;display:flex;align-items:center;justify-content:center}
-
-  /* Modos aplicados pelo balão (espelham as media queries de preferência) */
-  html.a11y-contraste{
-    --texto:rgba(244,239,233,0.92);
-    --texto-2:#C6C0BA;
-    --areia-dim:rgba(217,194,176,0.95);
-    --linha:rgba(217,194,176,0.45);
-    --linha-suave:rgba(244,239,233,0.3);
-  }
-  html.a11y-contraste .duo img{filter:grayscale(1) contrast(1.15) brightness(1)}
-  html.a11y-contraste .duo::after{opacity:.5}
-  html.a11y-contraste .phase .ix{-webkit-text-stroke:0;color:var(--areia)}
-  html.a11y-links a{text-decoration:underline !important;text-underline-offset:3px}
-  html.a11y-parado *,html.a11y-parado *::before,html.a11y-parado *::after{animation:none !important;transition:none !important}
-  html.a11y-parado .reveal{opacity:1;transform:none}
-
-  /* ---------- Black Friday (hotsite, ativo via html.bf) ---------- */
-  html:not(.bf) .bf-only{display:none !important}
-  html.bf .bf-hide{display:none !important}
-
-  .strip-bf{display:block;background:var(--areia);color:var(--preto);border-bottom:none;font-weight:500}
-  .strip-bf strong{color:var(--preto);font-weight:700}
-  .strip-bf:hover{text-decoration:underline;text-underline-offset:4px}
-
-  .bf-hero{position:relative;overflow:hidden;background:var(--preto);border-bottom:1px solid var(--linha)}
-  .bf-hero::before{
-    content:"";position:absolute;inset:0;pointer-events:none;
-    background:
-      radial-gradient(ellipse at 15% 20%,rgba(217,194,176,0.16) 0%,transparent 50%),
-      radial-gradient(ellipse at 90% 90%,rgba(156,122,88,0.18) 0%,transparent 55%);
-  }
-  .bf-tape{
-    position:relative;z-index:1;background:var(--areia);color:var(--preto);
-    transform:rotate(-1.6deg);margin:34px -20px 0;padding:12px 0;
-    overflow:hidden;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.6);
-  }
-  .bf-tape-track{display:inline-block;animation:marq 22s linear infinite}
-  .bf-tape span{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:1.35rem;letter-spacing:3px;margin:0 22px}
-  .bf-tape span::after{content:"■";font-size:.6rem;vertical-align:middle;margin-left:44px}
-  .bf-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:70px 28px 90px}
-  .bf-title{font-size:clamp(4.6rem,12vw,10rem);line-height:.84;margin:18px 0 0}
-  .bf-title .o{display:block;color:transparent;-webkit-text-stroke:2px var(--areia)}
-  .bf-title .f{display:block;color:var(--osso)}
-  .bf-off{
-    font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:clamp(3.4rem,7vw,5.4rem);
-    color:var(--areia);line-height:1;margin-top:20px;display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;
-  }
-  .bf-off small{font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;color:var(--osso);max-width:24ch;line-height:1.6;padding-bottom:8px}
-  .bf-lede{max-width:46ch;margin:22px 0 30px;font-size:1.04rem}
-  .bf-clock{display:flex;gap:10px;align-items:stretch}
-  .bf-clock .u{border:1px solid var(--linha);background:var(--carvao);min-width:84px;padding:12px 10px;text-align:center}
-  .bf-clock b{display:block;font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:2.8rem;line-height:1;color:var(--osso);font-variant-numeric:tabular-nums}
-  .bf-clock span{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--areia)}
-  .bf-clock-l{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--areia-dim);display:block;margin-bottom:10px}
-
-  .bf-offers{display:flex;flex-direction:column;gap:1px;background:var(--linha);border:1px solid var(--linha)}
-  .bf-offer{background:var(--carvao);padding:24px 26px;display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:center;transition:background .25s}
-  .bf-offer:hover{background:var(--grafite)}
-  .bf-offer.top{background:var(--grafite);box-shadow:inset 3px 0 0 var(--areia)}
-  .bf-offer h3{font-size:1.9rem;letter-spacing:1px}
-  .bf-offer .tot{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--texto);text-transform:uppercase;grid-column:1}
-  .bf-offer .tot s{color:var(--texto-2);margin-left:6px}
-  .bf-offer .pr{grid-column:2;grid-row:1 / span 2;text-align:right}
-  .bf-offer .pr s{display:block;font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--texto-2)}
-  .bf-offer .pr b{font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:2.6rem;line-height:1;color:var(--areia)}
-  .bf-offer .pr small{font-family:'IBM Plex Mono',monospace;font-size:.7rem;color:var(--texto-2);margin-left:2px}
-  .bf-offer .btn{grid-column:1 / -1;margin-top:12px;padding:14px;font-size:12px}
-  .bf-terms{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.2px;color:var(--texto-2);text-transform:uppercase;line-height:1.8;margin-top:16px}
-  .bf-apply-note{border:1px dashed rgba(217,194,176,.45);padding:14px 18px;margin:-12px 0 32px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1.5px;color:var(--areia);text-transform:uppercase;line-height:1.8}
-  html.bf .plan .ptag{color:var(--areia)}
-  .bf-preview-tag{
-    position:fixed;top:12px;right:12px;z-index:120;background:var(--osso);color:var(--preto);
-    font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:8px 12px;
-  }
-
-  /* ---------- Reveal ---------- */
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
-  .reveal.in{opacity:1;transform:none}
-
-  /* ---------- Responsivo ---------- */
-  @media(max-width:1020px){
-    .hero-stage{min-height:0}
-    .hero-photo{position:relative;width:100%;max-width:520px;aspect-ratio:4/5;margin-top:8px}
-    .hero h1{font-size:clamp(3.6rem,14vw,8rem)}
-    .arch{grid-template-columns:1fr;gap:44px}
-    .phases{grid-template-columns:1fr 1fr}
-    .plans{grid-template-columns:1fr 1fr}
-    .results{grid-template-columns:1fr}
-    .tf{grid-template-columns:1fr 1fr}
-    .apply-inner{grid-template-columns:1fr;gap:48px}
-    .bf-grid{grid-template-columns:1fr;gap:44px;padding:56px 28px 72px}
-  }
-  @media(max-width:680px){
-    .band{padding:78px 0}
-    .nav-links{display:none}
-    .nav-cta{display:none}
-    .burger{display:block}
-    .versus{grid-template-columns:1fr}
-    .vcol:first-child{border-right:none;border-bottom:1px solid var(--linha)}
-    .spec-row{grid-template-columns:1fr 1fr}
-    .spec{padding:22px 18px}
-    .spec:nth-child(odd){padding-left:0}
-    .spec:nth-child(even){border-right:none}
-    .spec:nth-child(-n+2){border-bottom:1px solid var(--linha)}
-    .phases,.plans{grid-template-columns:1fr}
-    .tf{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;background:none;border:none;padding-bottom:10px;margin:0 -28px;padding-left:28px;padding-right:28px;scroll-padding-left:28px}
-    .tf-card{flex:0 0 84%;scroll-snap-align:start;border:1px solid var(--linha)}
-    .creds{grid-template-columns:1fr 1fr}
-    .cred{padding:20px 14px 0}
-    .cred:nth-child(odd){padding-left:0}
-    .cred:nth-child(even){border-right:none}
-    .foot{flex-direction:column}
-    .fab{bottom:18px;right:18px}
-    .a11y-fab{bottom:18px;left:18px}
-    .a11y-panel{bottom:84px;left:18px}
-    .bf-clock .u{min-width:0;flex:1}
-    .bf-clock b{font-size:2.2rem}
-    .bf-offer{padding:20px 18px}
-  }
-  @media(prefers-reduced-motion:reduce){
-    .reveal{opacity:1;transform:none;transition:none}
-    .marquee-track,.bf-tape-track{animation:none}
-    html{scroll-behavior:auto}
-  }
-
-  /* Alto contraste solicitado pelo usuário (baixa visão) */
-  @media(prefers-contrast:more){
-    :root{
-      --texto:rgba(244,239,233,0.92);
-      --texto-2:#C6C0BA;
-      --areia-dim:rgba(217,194,176,0.95);
-      --linha:rgba(217,194,176,0.45);
-      --linha-suave:rgba(244,239,233,0.3);
+  <style>
+    /* Textura de azulejo/mosaico azul-marinho igual às capas do Instagram */
+    .bg-navy-mosaic {
+      background-color: #0A385C;
+      background-image:
+        linear-gradient(rgba(247, 244, 238, 0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(247, 244, 238, 0.055) 1px, transparent 1px),
+        radial-gradient(circle at 80% 15%, rgba(18, 77, 122, 0.75), transparent 55%);
+      background-size: 26px 26px, 26px 26px, 100% 100%;
     }
-    .duo img{filter:grayscale(1) contrast(1.15) brightness(1)}
-    .duo::after{opacity:.5}
-    .phase .ix{-webkit-text-stroke:0;color:var(--areia)}
-  }
 
-  /* Modo de cores forçadas (Alto Contraste do Windows) */
-  @media(forced-colors:active){
-    .duo::after,.hero-glow,.apply .glow,.hero-photo .fade{display:none}
-    .duo img{filter:none}
-    .phase .ix{-webkit-text-stroke:0;color:CanvasText}
-    .btn,.nav-cta,.chip,.fab{border:1px solid ButtonText}
-    .reveal{opacity:1;transform:none}
-  }
-</style>
-
-<!-- Structured data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": ["ProfessionalService", "HealthAndBeautyBusiness"],
-      "@id": "https://lukascapetinga.com.br/#business",
-      "name": "Lukas Capetinga — Arquitetura Corporal",
-      "description": "Consultoria de alta performance: auditoria biomecânica, gestão de sobrecarga e periodização calculada. Engenharia aplicada ao físico.",
-      "url": "https://lukascapetinga.com.br/",
-      "image": "https://lukascapetinga.com.br/images/lukas/Lucas.jpeg",
-      "logo": "https://lukascapetinga.com.br/images/logo.png",
-      "telephone": "+55-11-94883-4582",
-      "email": "contato@lukascapetinga.com.br",
-      "priceRange": "R$150 - R$1.200",
-      "areaServed": "Brasil",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "São Paulo",
-        "addressRegion": "SP",
-        "addressCountry": "BR"
-      },
-      "founder": { "@id": "https://lukascapetinga.com.br/#lukas" },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Protocolos de consultoria de musculação online",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "name": "Protocolo Mensal",
-            "description": "Avaliação inicial, treino individualizado, suporte via WhatsApp e ajuste mensal. R$150 por mês.",
-            "price": "150",
-            "priceCurrency": "BRL",
-            "url": "https://lukascapetinga.com.br/#protocolos"
-          },
-          {
-            "@type": "Offer",
-            "name": "Protocolo Trimestral",
-            "description": "Tudo do Mensal, com auditoria de vídeo da execução, ajuste a cada 45 dias e relatórios de progresso. R$405 por 3 meses (R$135 por mês).",
-            "price": "405",
-            "priceCurrency": "BRL",
-            "url": "https://lukascapetinga.com.br/#protocolos"
-          },
-          {
-            "@type": "Offer",
-            "name": "Protocolo Semestral",
-            "description": "Tudo do Trimestral, com chamada de vídeo mensal e prioridade no atendimento. R$720 por 6 meses (R$120 por mês).",
-            "price": "720",
-            "priceCurrency": "BRL",
-            "url": "https://lukascapetinga.com.br/#protocolos"
-          },
-          {
-            "@type": "Offer",
-            "name": "Protocolo Anual",
-            "description": "Tudo do Semestral, com reavaliação trimestral completa. R$1.200 por 12 meses (R$100 por mês).",
-            "price": "1200",
-            "priceCurrency": "BRL",
-            "url": "https://lukascapetinga.com.br/#protocolos"
-          }
-        ]
-      },
-      "sameAs": [
-        "https://www.instagram.com/lukascapetinga/"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://lukascapetinga.com.br/#lukas",
-      "name": "Lukas Capetinga",
-      "jobTitle": "Educador físico · Especialista em hipertrofia",
-      "image": "https://lukascapetinga.com.br/images/lukas/Lucas.jpeg",
-      "url": "https://lukascapetinga.com.br/",
-      "worksFor": { "@id": "https://lukascapetinga.com.br/#business" },
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "Registro profissional",
-        "name": "CREF 217730-G/SP",
-        "recognizedBy": { "@type": "Organization", "name": "Conselho Regional de Educação Física da 4ª Região (CREF4/SP)" }
-      },
-      "knowsAbout": ["Hipertrofia", "Periodização de treino", "Musculação", "Biomecânica", "Emagrecimento"],
-      "sameAs": [
-        "https://www.instagram.com/lukascapetinga/"
-      ]
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://lukascapetinga.com.br/#webpage",
-      "url": "https://lukascapetinga.com.br/",
-      "name": "Consultoria de Musculação Online | Lukas Capetinga · Arquitetura Corporal",
-      "description": "Consultoria de musculação online com Lukas Capetinga (CREF 217730-G/SP): treino personalizado, correção de execução por vídeo e periodização calculada.",
-      "inLanguage": "pt-BR",
-      "isPartOf": { "@id": "https://lukascapetinga.com.br/#website" },
-      "about": { "@id": "https://lukascapetinga.com.br/#business" },
-      "primaryImageOfPage": "https://lukascapetinga.com.br/images/lukas/Lucas.jpeg",
-      "datePublished": "2025-07-20",
-      "dateModified": "2026-11-15"
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://lukascapetinga.com.br/#website",
-      "url": "https://lukascapetinga.com.br/",
-      "name": "Lukas Capetinga — Arquitetura Corporal",
-      "inLanguage": "pt-BR",
-      "publisher": { "@id": "https://lukascapetinga.com.br/#business" }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://lukascapetinga.com.br/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Como funciona a consultoria online?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Após a aplicação, fazemos a avaliação completa do seu perfil, objetivos e rotina. Com base nos dados, projeto um protocolo de treino individualizado, entregue na plataforma. O acompanhamento é contínuo via WhatsApp, com ajustes sempre que os dados pedirem."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Preciso ter experiência em musculação?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Não. O protocolo é calibrado ao seu nível atual. Iniciante: padrão de movimento ensinado do zero e progressão gradual. Avançado: estímulos adequados para romper platô. O nível é apenas mais um parâmetro de projeto."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Posso treinar em casa ou preciso de academia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Onde for mais eficiente para você. O protocolo se adapta ao ambiente e aos equipamentos disponíveis — academia completa, home gym ou peso corporal. O acesso TotalPass amplia a rede de unidades disponíveis."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Qual a diferença entre os protocolos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Todos incluem avaliação inicial, treino individualizado e suporte direto. Engajamentos mais longos adicionam auditoria de vídeo da execução, chamadas de acompanhamento e reavaliações trimestrais — e quanto mais longo o plano, menor o valor por mês."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como é feito o pagamento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "PIX, cartão de crédito ou transferência. Os detalhes são alinhados no contato inicial pelo WhatsApp, junto com a confirmação da vaga."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Em quanto tempo vejo resultado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Os primeiros dados de evolução costumam aparecer entre a 4ª e a 6ª semana, variando conforme aderência, alimentação e genética. O acompanhamento garante que cada ciclo seja lido e recalibrado para manter a curva ascendente."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Quanto custa uma consultoria de musculação online?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mensal: R$150. Trimestral: R$405 (R$135 por mês). Semestral: R$720 (R$120 por mês). Anual: R$1.200 (R$100 por mês). Todos incluem treino individualizado e suporte direto via WhatsApp — os engajamentos mais longos adicionam auditoria de vídeo, chamadas de acompanhamento e reavaliações."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "A consultoria inclui dieta ou suplementação?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Não. A consultoria é de treino. Plano alimentar e prescrição de suplementos são atribuições do nutricionista — se você precisar, recomendo acompanhamento com um profissional de nutrição em paralelo ao protocolo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Consultoria de musculação online funciona?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Funciona quando há método e acompanhamento real. Aqui o protocolo é individualizado, a execução é auditada por vídeo e as variáveis são recalibradas a cada ciclo — o mesmo rigor de um acompanhamento presencial, com registro de dados contínuo. São mais de 500 físicos projetados com esse sistema."
-          }
-        }
-      ]
+    /* Textura sutil de papel revista off-white */
+    .bg-paper-editorial {
+      background-color: #F7F4EE;
+      background-image: radial-gradient(rgba(10, 56, 92, 0.06) 0.75px, transparent 0.75px);
+      background-size: 16px 16px;
     }
-  ]
-}
-</script>
+
+    /* Papel pautado de caderno (usado na ficha 3x10 e na prancheta do WhatsApp) */
+    .bg-notebook {
+      background-color: #F7F4EE;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 31px,
+        rgba(10, 56, 92, 0.14) 31px,
+        rgba(10, 56, 92, 0.14) 32px
+      );
+    }
+
+    /* Sombras secas de colagem editorial (zero cara de SaaS) */
+    .shadow-collage-crimson {
+      box-shadow: 8px 8px 0px #A3121F;
+    }
+
+    .shadow-collage-navy {
+      box-shadow: 8px 8px 0px #0A385C;
+    }
+
+    .shadow-collage-paper {
+      box-shadow: 8px 8px 0px #F7F4EE;
+    }
+
+    /* Borda de selo/recorte estilo sticker na foto principal */
+    .sticker-outline {
+      filter: drop-shadow(0 0 0 #F7F4EE) drop-shadow(8px 8px 0px #A3121F);
+    }
+
+    /* Faixa de texto contínua (marquee) */
+    @keyframes marqueeRun {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeRun 26s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    /* Trava rolagem horizontal em telas mobile */
+    html, body {
+      overflow-x: hidden;
+    }
+  </style>
 </head>
-<body>
+<body class="bg-paper-editorial text-navy font-sans antialiased selection:bg-crimson selection:text-paper pb-20 md:pb-0">
 
-<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <!-- =========================================================
+       CABEÇALHO EDITORIAL (FAIXA ASSINATURA DOS CARROSSÉIS)
+  ========================================================== -->
+  <header class="sticky top-0 z-50 bg-navy-dark text-paper border-b-2 border-crimson">
+    <!-- Linha de assinatura editorial idêntica ao topo dos seus posts -->
+    <div class="border-b border-paper/15 py-1.5 px-4">
+      <div class="max-w-7xl mx-auto flex items-center justify-between font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-paper/80">
+        <span>@lukascapetinga.personal</span>
+        <span class="hidden sm:inline-flex items-center gap-2 font-bold text-paper">
+          <span class="text-crimson-light">★</span>
+          LUKAS CAPETINGA PERSONAL
+          <span class="text-crimson-light">★</span>
+        </span>
+        <span>São Paulo / Online</span>
+      </div>
+    </div>
 
-<div class="strip bf-hide">Processo seletivo aberto — <strong>10 vagas / mês</strong> · Consultoria por aplicação</div>
-<a class="strip strip-bf bf-only" href="#black-friday">Black Friday — <strong>20% off</strong> nos protocolos Trimestral, Semestral e Anual · termina em <strong class="bf-strip-time" aria-hidden="true">--:--:--</strong><span class="sr-only">às 23:59 de hoje, horário de Brasília</span></a>
+    <!-- Navegação principal -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#topo" class="flex items-baseline gap-2.5 group">
+        <span class="font-display text-2xl sm:text-3xl tracking-wider uppercase text-paper leading-none">
+          LUKAS CAPETINGA
+        </span>
+        <span class="hidden md:inline font-serif italic text-lg text-paper/80">
+          consultoria online
+        </span>
+      </a>
 
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top">
-      <span class="dot"></span>
-      <span>LUKAS CAPETINGA<small>ARQUITETURA CORPORAL</small></span>
-    </a>
-    <nav class="nav-links" aria-label="Navegação principal">
-      <a href="#resultados">Resultados</a>
-      <a href="#protocolos">Planos e preços</a>
-      <a href="#metodo">Método</a>
-      <a href="#arquiteto">O Arquiteto</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="nav-cta bf-hide" href="#aplicar">Aplicar</a>
-    <a class="nav-cta bf-only" href="#black-friday">20% off hoje</a>
-    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><span aria-hidden="true">≡</span></button>
-  </div>
-  <nav class="mobile-menu" id="mobileMenu" aria-label="Navegação principal (menu móvel)">
-    <a href="#resultados">Resultados</a>
-    <a href="#protocolos">Planos e preços</a>
-    <a href="#metodo">Método</a>
-    <a href="#arquiteto">O Arquiteto</a>
-    <a href="#faq">FAQ</a>
-    <a class="bf-only" href="#black-friday">Black Friday · 20% off</a>
-    <a href="#aplicar">Aplicar para consultoria</a>
-  </nav>
-</header>
+      <!-- Links Desktop -->
+      <nav class="hidden md:flex items-center gap-7 font-mono text-xs uppercase tracking-widest text-paper/85">
+        <a href="#manifesto" class="hover:text-white underline-offset-4 hover:underline">O Método</a>
+        <a href="#resultados" class="hover:text-white underline-offset-4 hover:underline">Resultados</a>
+        <a href="#planos" class="hover:text-white underline-offset-4 hover:underline">Planos</a>
+        <a href="#sobre" class="hover:text-white underline-offset-4 hover:underline">Quem Sou</a>
+        <a href="#faq" class="hover:text-white underline-offset-4 hover:underline">Dúvidas</a>
+      </nav>
 
-<main id="conteudo">
+      <!-- CTA Direto + Botão Menu Mobile -->
+      <div class="flex items-center gap-2.5">
+        <a href="#comecar" class="bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-[11px] sm:text-xs uppercase tracking-widest px-4 sm:px-5 py-2.5 rounded-md transition-colors">
+          Começar agora
+        </a>
+        <button id="menu-toggle" type="button" aria-label="Abrir navegação" class="md:hidden p-2.5 rounded-md border border-paper/25 text-paper hover:bg-paper/10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
 
-<!-- BLACK FRIDAY — hotsite (visível somente com html.bf) -->
-<section class="bf-hero bf-only" id="black-friday" aria-labelledby="bfTitulo">
-  <div class="bf-tape" aria-hidden="true">
-    <div class="bf-tape-track">
-      <span>Black Friday</span><span>−20% off</span><span>Só hoje</span><span>Trimestral · Semestral · Anual</span><span>Black Friday</span><span>−20% off</span><span>Só hoje</span><span>Trimestral · Semestral · Anual</span>
+    <!-- Menu Mobile -->
+    <div id="mobile-drawer" class="hidden md:hidden bg-navy-dark border-t border-paper/15 px-4 py-4 space-y-1 font-mono text-xs uppercase tracking-widest">
+      <a href="#manifesto" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">O Método</a>
+      <a href="#resultados" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Resultados Reais</a>
+      <a href="#planos" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Planos e Preços</a>
+      <a href="#sobre" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Sobre o Lukas</a>
+      <a href="#faq" class="mobile-nav-link block py-3 px-3 rounded-md hover:bg-paper/10">Dúvidas</a>
     </div>
-  </div>
-  <div class="wrap bf-grid">
-    <div>
-      <span class="eyebrow">Somente hoje · 27 de novembro</span>
-      <h2 class="bf-title" id="bfTitulo"><span class="o">Black</span><span class="f">Friday</span></h2>
-      <p class="bf-off">−20% <small>nos protocolos Trimestral, Semestral e Anual</small></p>
-      <p class="bf-lede">Uma vez por ano. A mesma consultoria, o mesmo acompanhamento direto do Lukas — com 20% a menos no período inteiro. Vale só até 23:59 de hoje e dentro das 10 vagas do mês.</p>
-      <span class="bf-clock-l">A oferta termina em</span>
-      <div class="bf-clock" role="timer" aria-label="Tempo restante da oferta de Black Friday">
-        <div class="u"><b class="bf-h">--</b><span>horas</span></div>
-        <div class="u"><b class="bf-m">--</b><span>min</span></div>
-        <div class="u"><b class="bf-s">--</b><span>seg</span></div>
-      </div>
-      <p class="sr-only">Oferta válida até 23:59 de 27 de novembro de 2026, horário de Brasília.</p>
-    </div>
-    <div>
-      <div class="bf-offers">
-        <div class="bf-offer">
-          <h3>Anual</h3>
-          <span class="tot">Total R$960 · 12 meses <s>R$1.200</s></span>
-          <div class="pr"><span class="sr-only">De R$100 por mês, por </span><s aria-hidden="true">R$100/mês</s><b>R$80</b><small>/mês</small></div>
-          <a class="btn" href="#aplicar" data-plano="Anual">Garantir o Anual com 20% off <span class="arw" aria-hidden="true">→</span></a>
-        </div>
-        <div class="bf-offer top">
-          <h3>Semestral</h3>
-          <span class="tot">Total R$576 · 6 meses <s>R$720</s></span>
-          <div class="pr"><span class="sr-only">De R$120 por mês, por </span><s aria-hidden="true">R$120/mês</s><b>R$96</b><small>/mês</small></div>
-          <a class="btn" href="#aplicar" data-plano="Semestral">Garantir o Semestral com 20% off <span class="arw" aria-hidden="true">→</span></a>
-        </div>
-        <div class="bf-offer">
-          <h3>Trimestral</h3>
-          <span class="tot">Total R$324 · 3 meses <s>R$405</s></span>
-          <div class="pr"><span class="sr-only">De R$135 por mês, por </span><s aria-hidden="true">R$135/mês</s><b>R$108</b><small>/mês</small></div>
-          <a class="btn" href="#aplicar" data-plano="Trimestral">Garantir o Trimestral com 20% off <span class="arw" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-      <p class="bf-terms">Válido somente em 27/11/2026 até 23:59 (Brasília) · Novas contratações · Sujeito às vagas do mês · <a href="#protocolos">Ver o que cada protocolo inclui</a></p>
-    </div>
-  </div>
-</section>
+  </header>
 
-<!-- HERO -->
-<section class="hero" id="top" aria-label="Apresentação">
-  <div class="hero-glow"></div>
-  <div class="wrap hero-stage">
-    <div class="hero-photo duo reveal">
-      <img src="images/lukas/Lucas.jpeg" alt="Lukas Capetinga, personal trainer e especialista em hipertrofia, na academia em São Paulo" width="1285" height="1286" fetchpriority="high">
-      <div class="fade"></div>
-      <div class="stamp">LUKAS CAPETINGA · CREF 217730-G/SP</div>
-    </div>
-    <div class="hero-copy">
-      <span class="eyebrow reveal">Consultoria de musculação · São Paulo / online</span>
-      <h1 class="reveal"><span class="sr-only">Consultoria de musculação online — </span><span class="l1">Corpo não</span><span class="l1">se ganha.</span><span class="l2">Se projeta.</span></h1>
-      <p class="lede reveal">Consultoria de musculação online com auditoria biomecânica, gestão de sobrecarga e periodização calculada. Aqui você não compra uma ficha de treino — entra em um projeto de engenharia do seu físico, lido e recalibrado a cada ciclo.</p>
-      <div class="hero-actions reveal">
-        <a class="btn" href="#aplicar">Aplicar para consultoria <span class="arw" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="#protocolos">Ver planos e preços</a>
-      </div>
-    </div>
-  </div>
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Hipertrofia</span><span>Periodização calculada</span><span>Auditoria de vídeo</span><span>Sobrecarga progressiva</span><span>Correção de execução</span><span>Hipertrofia</span><span>Periodização calculada</span><span>Auditoria de vídeo</span><span>Sobrecarga progressiva</span><span>Correção de execução</span>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="spec-row reveal">
-      <div class="spec"><div class="k">Experiência</div><div class="v">10+ anos</div></div>
-      <div class="spec"><div class="k">Físicos projetados</div><div class="v">500+</div></div>
-      <div class="spec"><div class="k">Registro CREF / SP</div><div class="v">217730-G</div></div>
-      <div class="spec"><div class="k">Planos a partir de</div><div class="v"><a href="#protocolos"><span class="bf-hide">R$100/mês</span><span class="bf-only">R$80/mês</span></a></div></div>
-    </div>
-  </div>
-</section>
+  <!-- =========================================================
+       HERO EDITORIAL (CAPA DE REVISTA + COLAGEM)
+  ========================================================== -->
+  <section id="topo" class="bg-navy-mosaic text-paper relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-24">
+    <!-- Estrela recortada decorativa no fundo -->
+    <svg class="hidden lg:block absolute -top-6 right-16 w-20 h-20 text-crimson opacity-90" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+      <polygon points="50,0 62,36 100,38 70,60 80,98 50,76 20,98 30,60 0,38 38,36"/>
+    </svg>
 
-<!-- RESULTADOS -->
-<section class="band" id="resultados">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Antes e depois</span>
-      <h2>Resultados reais</h2>
-      <p>Transformações de alunos da consultoria — e, logo abaixo, os números de quem mediu o início e o fim de cada ciclo.</p>
-    </div>
-    <div class="tf reveal" role="list" aria-label="Transformações de alunos: antes e depois" tabindex="0">
-      <figure class="tf-card" role="listitem">
-        <div class="tf-pair">
-          <div class="tf-img antes"><picture><source srcset="images/transformacao/t7-antes.webp" type="image/webp"><img src="images/transformacao/t7-antes.jpg" alt="Aluno da consultoria, antes: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Antes</span></div>
-          <div class="tf-img depois"><picture><source srcset="images/transformacao/t7-depois.webp" type="image/webp"><img src="images/transformacao/t7-depois.jpg" alt="Aluno da consultoria, depois: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Depois</span></div>
-        </div>
-        <figcaption>Aluno · vista frontal</figcaption>
-      </figure>
-      <figure class="tf-card" role="listitem">
-        <div class="tf-pair">
-          <div class="tf-img antes"><picture><source srcset="images/transformacao/t3-antes.webp" type="image/webp"><img src="images/transformacao/t3-antes.jpg" alt="Aluna da consultoria, antes: vista lateral" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Antes</span></div>
-          <div class="tf-img depois"><picture><source srcset="images/transformacao/t3-depois.webp" type="image/webp"><img src="images/transformacao/t3-depois.jpg" alt="Aluna da consultoria, depois: vista lateral" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Depois</span></div>
-        </div>
-        <figcaption>Aluna · vista lateral</figcaption>
-      </figure>
-      <figure class="tf-card" role="listitem">
-        <div class="tf-pair">
-          <div class="tf-img antes"><picture><source srcset="images/transformacao/t1-antes.webp" type="image/webp"><img src="images/transformacao/t1-antes.jpg" alt="Aluno da consultoria, antes: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Antes</span></div>
-          <div class="tf-img depois"><picture><source srcset="images/transformacao/t1-depois.webp" type="image/webp"><img src="images/transformacao/t1-depois.jpg" alt="Aluno da consultoria, depois: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Depois</span></div>
-        </div>
-        <figcaption>Aluno · vista frontal</figcaption>
-      </figure>
-      <figure class="tf-card" role="listitem">
-        <div class="tf-pair">
-          <div class="tf-img antes"><picture><source srcset="images/transformacao/t4-antes.webp" type="image/webp"><img src="images/transformacao/t4-antes.jpg" alt="Aluna da consultoria, antes: vista posterior" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Antes</span></div>
-          <div class="tf-img depois"><picture><source srcset="images/transformacao/t4-depois.webp" type="image/webp"><img src="images/transformacao/t4-depois.jpg" alt="Aluna da consultoria, depois: vista posterior" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Depois</span></div>
-        </div>
-        <figcaption>Aluna · vista posterior</figcaption>
-      </figure>
-      <figure class="tf-card" role="listitem">
-        <div class="tf-pair">
-          <div class="tf-img antes"><picture><source srcset="images/transformacao/t2-antes.webp" type="image/webp"><img src="images/transformacao/t2-antes.jpg" alt="Aluno da consultoria, antes: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Antes</span></div>
-          <div class="tf-img depois"><picture><source srcset="images/transformacao/t2-depois.webp" type="image/webp"><img src="images/transformacao/t2-depois.jpg" alt="Aluno da consultoria, depois: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Depois</span></div>
-        </div>
-        <figcaption>Aluno · vista frontal</figcaption>
-      </figure>
-      <figure class="tf-card" role="listitem">
-        <div class="tf-pair">
-          <div class="tf-img antes"><picture><source srcset="images/transformacao/t5-antes.webp" type="image/webp"><img src="images/transformacao/t5-antes.jpg" alt="Aluna da consultoria, antes: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Antes</span></div>
-          <div class="tf-img depois"><picture><source srcset="images/transformacao/t5-depois.webp" type="image/webp"><img src="images/transformacao/t5-depois.jpg" alt="Aluna da consultoria, depois: vista frontal" width="480" height="960" loading="lazy" decoding="async"></picture><span class="tf-tag" aria-hidden="true">Depois</span></div>
-        </div>
-        <figcaption>Aluna · vista frontal</figcaption>
-      </figure>
-    </div>
-    <p class="tf-note reveal">Fotos reais de alunos da consultoria, publicadas com autorização · Resultados individuais variam conforme aderência, rotina e genética</p>
-    <div class="results reveal">
-      <div class="rcard">
-        <span class="sr-only">Fran Cristina perdeu 12 quilos em 3 meses: de 72 para 60 quilos, com objetivo de definição.</span>
-        <div class="delta" aria-hidden="true">−12 kg</div>
-        <div class="rhead">
-          <div class="avatar duo"><img src="images/Fran.jpeg" alt="Fran Cristina, aluna da consultoria de musculação online" width="960" height="1280" loading="lazy" decoding="async"></div>
-          <div><span class="who">Fran Cristina</span><span class="plan-l">Protocolo Trimestral</span></div>
-        </div>
-        <div class="data">PERÍODO <strong>3 meses</strong><br>72 kg <strong>→</strong> 60 kg<br>OBJETIVO <strong>definição</strong></div>
-        <blockquote>"Minha evolução foi surreal: corpo mais firme, força aumentando e autoestima em alta. Ter alguém que entende e guia faz toda a diferença."</blockquote>
-      </div>
-      <div class="rcard">
-        <span class="sr-only">João Machado ganhou 8 quilos de massa magra em 3 meses: de 68 para 76 quilos.</span>
-        <div class="delta" aria-hidden="true">+8 kg</div>
-        <div class="rhead">
-          <div class="avatar duo"><img src="images/Joao.jpeg" alt="João Machado, aluno da consultoria de musculação online" width="1072" height="1103" loading="lazy" decoding="async"></div>
-          <div><span class="who">João Machado</span><span class="plan-l">Protocolo Semestral</span></div>
-        </div>
-        <div class="data">PERÍODO <strong>3 meses</strong><br>68 kg <strong>→</strong> 76 kg<br>OBJETIVO <strong>massa magra</strong></div>
-        <blockquote>"Esses protocolos mudaram tudo. Mais forte, com muito mais disposição e vendo resultado real. O acompanhamento faz a diferença."</blockquote>
-      </div>
-      <div class="rcard">
-        <span class="sr-only">Mariana Mendes aumentou 40% a força em 2 meses: supino de 30 para 42 quilos.</span>
-        <div class="delta" aria-hidden="true">+40%</div>
-        <div class="rhead">
-          <div class="avatar duo"><img src="images/Mari.jpeg" alt="Mariana Mendes, aluna da consultoria de musculação online" width="1230" height="1080" loading="lazy" decoding="async"></div>
-          <div><span class="who">Mariana Mendes</span><span class="plan-l">Protocolo Mensal</span></div>
-        </div>
-        <div class="data">PERÍODO <strong>2 meses</strong><br>SUPINO 30 kg <strong>→</strong> 42 kg<br>OBJETIVO <strong>força</strong></div>
-        <blockquote>"Senti uma diferença enorme: muito mais definida, rendendo mais e evoluindo nas cargas. Cada exercício tem um motivo claro."</blockquote>
-      </div>
-    </div>
-  </div>
-</section>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
 
-<!-- PROTOCOLOS -->
-<section class="band" id="protocolos">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Engajamento</span>
-      <h2>Protocolos</h2>
-      <p>Quanto mais longo o engajamento, mais profunda a engenharia — e menor o valor por mês. Auditoria de vídeo, chamadas e reavaliações entram conforme o ciclo se estende.</p>
+        <!-- Bloco Tipográfico Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Fita editorial inclinada -->
+          <div class="inline-block bg-paper text-navy font-mono text-[11px] font-bold uppercase tracking-[0.18em] px-3.5 py-1.5 rounded-sm -rotate-1 shadow-md">
+            Musculação • Consultoria Online • CREF 217730-G/SP
+          </div>
+
+          <!-- Manchete estilo capa de carrossel/revista -->
+          <div class="space-y-1">
+            <h1 class="font-display uppercase tracking-tight leading-[0.92] text-[3.2rem] sm:text-[4.6rem] lg:text-[5.6rem] text-paper">
+              VOCÊ NÃO É<br>
+              TODO MUNDO.<br>
+              <span class="block mt-2">
+                <span class="inline-block bg-crimson text-paper px-3 sm:px-4 py-1 rounded-sm -rotate-1 shadow-lg">
+                  SEU TREINO TAMBÉM NÃO.
+                </span>
+              </span>
+            </h1>
+          </div>
+
+          <!-- Subtítulo em Serifa Itálica (assinatura visual forte) -->
+          <p class="font-serif italic text-2xl sm:text-3xl lg:text-[2.15rem] text-paper/95 leading-snug max-w-2xl">
+            Treino individualizado no app, ajuste de execução por vídeo e periodização real — feito pra quem trabalha, tem vida social e cansou de treinar no escuro.
+          </p>
+
+          <!-- CTAs com contraste editorial -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <a href="#comecar" class="inline-flex items-center justify-center gap-2.5 bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-xs sm:text-sm uppercase tracking-widest px-7 py-4 rounded-md shadow-collage-paper transition-transform hover:-translate-y-0.5">
+              Montar meu treino agora
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#planos" class="inline-flex items-center justify-center gap-2 bg-transparent border-2 border-paper text-paper hover:bg-paper hover:text-navy font-mono font-bold text-xs sm:text-sm uppercase tracking-widest px-7 py-4 rounded-md transition-colors">
+              Ver planos e valores
+            </a>
+          </div>
+
+          <!-- Mini-especificações diretas (zero promessa vazia) -->
+          <div class="pt-3 border-t border-paper/15 grid grid-cols-3 gap-4 max-w-lg font-mono">
+            <div>
+              <div class="font-display text-2xl sm:text-3xl text-paper">10+ ANOS</div>
+              <div class="text-[10px] uppercase tracking-wider text-paper/70">De prática real</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl sm:text-3xl text-crimson-light">500+</div>
+              <div class="text-[10px] uppercase tracking-wider text-paper/70">Alunos atendidos</div>
+            </div>
+            <div>
+              <div class="font-display text-2xl sm:text-3xl text-paper">R$100<span class="text-sm">/mês</span></div>
+              <div class="text-[10px] uppercase tracking-wider text-paper/70">A partir de</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bloco Visual Direito: Polaroid / Colagem Editorial do Lukas -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end pt-4 lg:pt-0">
+          <div class="relative w-full max-w-sm sm:max-w-md">
+            <!-- Fita adesiva vermelha no topo da polaroid -->
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 z-20 w-32 h-7 bg-crimson -rotate-2 rounded-sm shadow-md flex items-center justify-center">
+              <span class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-paper">LUKAS PERSONAL</span>
+            </div>
+
+            <!-- Moldura de Recorte Papel Off-White -->
+            <div class="bg-paper p-3 pb-4 rounded-md shadow-collage-crimson rotate-1">
+              <div class="relative aspect-[4/5] bg-navy-dark rounded-sm overflow-hidden">
+                <!--
+                  TROQUE O SRC ABAIXO PELA SUA FOTO REAL (ex: "./IMG_2092.jpg")
+                -->
+                <img
+                  src="images/lukas/Lucas.jpeg"
+                  alt="Lukas Capetinga na academia"
+                  class="w-full h-full object-cover object-top"
+                >
+                <!-- Carimbo circular no canto superior direito da foto -->
+                <div class="absolute top-3 right-3 w-20 h-20 rounded-full border-2 border-dashed border-paper bg-crimson/95 text-paper flex flex-col items-center justify-center text-center leading-tight rotate-12 shadow-md">
+                  <span class="font-mono text-[8px] uppercase tracking-wider">Treino</span>
+                  <span class="font-display text-sm uppercase tracking-wide">100% APP</span>
+                  <span class="font-mono text-[8px] uppercase">+ Vídeo</span>
+                </div>
+              </div>
+
+              <!-- Legenda manuscrita/editorial da Polaroid -->
+              <div class="mt-3 px-1 flex items-center justify-between text-navy">
+                <div>
+                  <span class="font-serif italic text-xl leading-none block">Treino possível de verdade.</span>
+                </div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-widest bg-navy text-paper px-2 py-1 rounded-sm">
+                  CREF 217730-G
+                </span>
+              </div>
+            </div>
+
+            <!-- Estrela vermelha sobrepondo canto inferior esquerdo -->
+            <svg class="absolute -bottom-6 -left-5 w-14 h-14 text-crimson drop-shadow" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+              <polygon points="50,2 63,35 98,38 71,61 80,96 50,76 20,96 29,61 2,38 37,35"/>
+            </svg>
+          </div>
+        </div>
+
+      </div>
     </div>
-    <div class="plans reveal">
-      <div class="plan">
-        <span class="ptag">&nbsp;</span>
-        <h3>Mensal</h3>
-        <span class="sub">Entrada no sistema</span>
-        <div class="price">R$150<small>/mês</small></div>
-        <span class="price-eq">Total R$150 · 1 mês</span>
-        <ul>
-          <li>Avaliação inicial completa (anamnese)</li>
-          <li>Protocolo de treino individualizado</li>
-          <li>Suporte direto via WhatsApp</li>
-          <li>Ajuste mensal do protocolo</li>
-        </ul>
-        <a class="btn" href="#aplicar" data-plano="Mensal">Aplicar</a>
-      </div>
-      <div class="plan feat">
-        <span class="ptag"><span class="bf-hide">// Mais escolhido</span><span class="bf-only">// Black Friday · −20%</span></span>
-        <h3>Trimestral</h3>
-        <span class="sub">Melhor custo-benefício</span>
-        <div class="bf-hide">
-          <div class="price">R$135<small>/mês</small></div>
-          <span class="price-eq">Total R$405 · 3 meses</span>
-          <span class="price-save">Economia de R$45 (−10%) frente ao mensal</span>
-        </div>
-        <div class="bf-only">
-          <span class="price-old"><span class="sr-only">Preço normal: </span><s>R$135/mês</s></span>
-          <div class="price">R$108<small>/mês</small></div>
-          <span class="price-eq">Total R$324 · 3 meses <s>R$405</s></span>
-          <span class="price-save">Black Friday: R$81 de desconto</span>
-        </div>
-        <ul>
-          <li>Tudo do protocolo Mensal</li>
-          <li>Auditoria de vídeo da execução</li>
-          <li>Ajuste a cada 45 dias</li>
-          <li>Relatórios de progresso detalhados</li>
-        </ul>
-        <a class="btn" href="#aplicar" data-plano="Trimestral"><span class="bf-hide">Aplicar</span><span class="bf-only">Garantir 20% off</span></a>
-      </div>
-      <div class="plan">
-        <span class="ptag"><span class="bf-hide">&nbsp;</span><span class="bf-only">// Black Friday · −20%</span></span>
-        <h3>Semestral</h3>
-        <span class="sub">Construção completa</span>
-        <div class="bf-hide">
-          <div class="price">R$120<small>/mês</small></div>
-          <span class="price-eq">Total R$720 · 6 meses</span>
-          <span class="price-save">Economia de R$180 (−20%) frente ao mensal</span>
-        </div>
-        <div class="bf-only">
-          <span class="price-old"><span class="sr-only">Preço normal: </span><s>R$120/mês</s></span>
-          <div class="price">R$96<small>/mês</small></div>
-          <span class="price-eq">Total R$576 · 6 meses <s>R$720</s></span>
-          <span class="price-save">Black Friday: R$144 de desconto</span>
-        </div>
-        <ul>
-          <li>Tudo do protocolo Trimestral</li>
-          <li>Chamada de vídeo mensal</li>
-          <li>Prioridade no atendimento</li>
-        </ul>
-        <a class="btn" href="#aplicar" data-plano="Semestral"><span class="bf-hide">Aplicar</span><span class="bf-only">Garantir 20% off</span></a>
-      </div>
-      <div class="plan">
-        <span class="ptag"><span class="bf-hide">// Menor valor por mês</span><span class="bf-only">// Black Friday · −20%</span></span>
-        <h3>Anual</h3>
-        <span class="sub">Engajamento total</span>
-        <div class="bf-hide">
-          <div class="price">R$100<small>/mês</small></div>
-          <span class="price-eq">Total R$1.200 · 12 meses</span>
-          <span class="price-save">Economia de R$600 (−33%) frente ao mensal</span>
-        </div>
-        <div class="bf-only">
-          <span class="price-old"><span class="sr-only">Preço normal: </span><s>R$100/mês</s></span>
-          <div class="price">R$80<small>/mês</small></div>
-          <span class="price-eq">Total R$960 · 12 meses <s>R$1.200</s></span>
-          <span class="price-save">Black Friday: R$240 de desconto</span>
-        </div>
-        <ul>
-          <li>Tudo do protocolo Semestral</li>
-          <li>Reavaliação trimestral completa</li>
-          <li>Ciclo anual de periodização planejado</li>
-        </ul>
-        <a class="btn" href="#aplicar" data-plano="Anual"><span class="bf-hide">Aplicar</span><span class="bf-only">Garantir 20% off</span></a>
-      </div>
-    </div>
-    <div class="reveal">
-      <p class="plans-note">Preços em valor mensal equivalente; o total de cada período aparece abaixo do preço · Pagamento via PIX, cartão de crédito ou transferência · 10 novos projetos por mês, por aplicação</p>
-      <p class="plans-note bf-only">Black Friday: 20% off válido somente em 27/11/2026, até 23:59 (horário de Brasília), para novas contratações dos protocolos Trimestral, Semestral e Anual, dentro das vagas do mês. O Mensal não tem desconto.</p>
-      <p class="plans-note plans-scope">A consultoria é de treino. Plano alimentar e suplementação são atribuições de nutricionista.</p>
+  </section>
+
+  <!-- =========================================================
+       FAIXA EDITORIAL MARQUEE (VERMELHO CARMIM)
+  ========================================================== -->
+  <div class="bg-crimson text-paper py-3 border-y-2 border-navy-dark overflow-hidden">
+    <div class="marquee-track font-display text-lg sm:text-xl tracking-widest uppercase items-center">
+      <span class="mx-5">SEM FICHA GENÉRICA DE 3X10</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">TREINO NO APLICATIVO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">AUDITORIA DE VÍDEO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">PROGRESSÃO DE CARGA REAL</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">FEITO PRA SUA ROTINA</span>
+      <span class="text-paper/70">★</span>
+      <!-- Repetição para loop contínuo -->
+      <span class="mx-5">SEM FICHA GENÉRICA DE 3X10</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">TREINO NO APLICATIVO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">AUDITORIA DE VÍDEO</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">PROGRESSÃO DE CARGA REAL</span>
+      <span class="text-paper/70">★</span>
+      <span class="mx-5">FEITO PRA SUA ROTINA</span>
+      <span class="text-paper/70">★</span>
     </div>
   </div>
-</section>
 
-<!-- TREINAR x AUDITAR -->
-<section class="band">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Diagnóstico de método</span>
-      <h2>Treinar não é auditar</h2>
-      <p>A maioria treina. Poucos auditam. A diferença entre repetir estímulos e ler dados é a diferença entre torcer por um resultado e projetá-lo.</p>
-    </div>
-    <div class="versus reveal">
-      <div class="vcol old">
-        <span class="tag">// Modelo comum</span>
-        <h3>Treinar</h3>
-        <ul class="vlist">
-          <li>Repetição de estímulos sem leitura de dados</li>
-          <li>Execução guiada por "sentir" o músculo</li>
-          <li>Volume e intensidade definidos no improviso</li>
-          <li>Motivação tratada como metodologia</li>
-        </ul>
-      </div>
-      <div class="vcol new">
-        <span class="tag">// Arquitetura corporal</span>
-        <h3>Auditar</h3>
-        <ul class="vlist">
-          <li>Análise biomecânica de cada eixo articular</li>
-          <li>Gestão de sobrecarga progressiva e mensurável</li>
-          <li>Periodização com variáveis controladas</li>
-          <li>Decisão por dados — cálculo, não improviso</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+  <!-- =========================================================
+       SEÇÃO MANIFESTO: A FICHA 3X10 "REPROVADA" VS. CONSULTORIA
+       (Conecta diretamente com o estilo dos seus carrosséis)
+  ========================================================== -->
+  <section id="manifesto" class="bg-paper-editorial py-16 sm:py-24 border-b-2 border-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
-<!-- MÉTODO -->
-<section class="band" id="metodo">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Pipeline de execução</span>
-      <h2>O método, em fases</h2>
-      <p>Um processo linear e mensurável. Cada fase produz dados que alimentam a próxima. Nada aleatório, nada motivacional.</p>
-    </div>
-    <div class="phases reveal">
-      <div class="phase">
-        <span class="ix">01</span>
-        <h3>Diagnóstico</h3>
-        <p>Anamnese completa, leitura de histórico, mapeamento de limitações e dos eixos articulares disponíveis.</p>
-        <span class="meta">Anamnese · Métricas · Linha de base</span>
-      </div>
-      <div class="phase">
-        <span class="ix">02</span>
-        <h3>Projeto</h3>
-        <p>Periodização individual, seleção de estímulos e definição da curva de sobrecarga conforme seus parâmetros.</p>
-        <span class="meta">Periodização · Carga · Estímulo</span>
-      </div>
-      <div class="phase">
-        <span class="ix">03</span>
-        <h3>Auditoria</h3>
-        <p>Análise de vídeo da execução, correção do padrão de movimento e ajuste técnico contínuo via suporte direto.</p>
-        <span class="meta">Vídeo · Padrão · Correção</span>
-      </div>
-      <div class="phase">
-        <span class="ix">04</span>
-        <h3>Recalibração</h3>
-        <p>Releitura de dados, reavaliação física e recalibração das variáveis para sustentar a evolução por ciclos.</p>
-        <span class="meta">Reavaliação · Dados · Ciclo</span>
-      </div>
-    </div>
-  </div>
-</section>
+        <!-- Esquerda: Ilustração Editorial da Ficha 3x10 Carimbada REPROVADO -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-notebook border-2 border-navy rounded-md p-6 sm:p-8 shadow-collage-navy -rotate-1">
+            <!-- Linha vermelha vertical estilo caderno -->
+            <div class="absolute top-0 bottom-0 left-9 w-px bg-crimson/35" aria-hidden="true"></div>
 
-<!-- ARQUITETO -->
-<section class="band" id="arquiteto">
-  <div class="wrap">
-    <div class="arch">
-      <div class="arch-photo duo reveal">
-        <img src="images/lukas/lukas-treino.jpeg" alt="Lukas Capetinga, educador físico, em treino de corrida em São Paulo" width="1132" height="1599" loading="lazy" decoding="async">
-        <div class="stamp">REF // LC-001 · CREF 217730-G/SP</div>
+            <!-- Fita azul segurando o papel -->
+            <div class="absolute -top-3.5 left-8 w-24 h-6 bg-navy rotate-2 rounded-sm"></div>
+
+            <div class="pl-6 relative">
+              <div class="flex items-center justify-between border-b-2 border-navy pb-2 mb-4">
+                <span class="font-display text-xl uppercase tracking-wide text-navy">FICHA PADRÃO DE ACADEMIA</span>
+                <span class="font-mono text-[10px] uppercase text-navy/60">CTRL+C</span>
+              </div>
+
+              <!-- Lista riscada -->
+              <ul class="font-mono text-xs sm:text-sm text-navy/65 space-y-3 line-through decoration-crimson/70">
+                <li class="flex justify-between"><span>01. Supino Reto</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>02. Supino Inclinado</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>03. Peck Deck</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>04. Crossover</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>05. Tríceps Corda</span><span>3x10</span></li>
+                <li class="flex justify-between"><span>06. Esteira 1 hora</span><span>todo dia</span></li>
+              </ul>
+
+              <p class="mt-5 font-serif italic text-lg text-navy/80">
+                "Igual para 50 pessoas diferentes, sem olhar sua rotina, postura ou carga."
+              </p>
+
+              <!-- Carimbo gigante REPROVADO (igual ao seu Post 09!) -->
+              <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div class="border-4 border-crimson text-crimson font-display text-4xl sm:text-5xl uppercase tracking-widest px-5 py-1.5 rounded-sm -rotate-12 bg-paper/80 backdrop-blur-[1px]">
+                  REPROVADO
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direita: Como funciona de verdade na consultoria -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-block bg-crimson text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">
+            ★ Por que o seu treino trava
+          </div>
+
+          <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl uppercase leading-[0.95] text-navy">
+            VOCÊ NÃO PRECISA DE UM TREINO PERFEITO.<br>
+            <span class="font-serif italic lowercase font-normal text-crimson text-4xl sm:text-6xl">
+              precisa de um treino possível.
+            </span>
+          </h2>
+
+          <p class="text-navy/85 text-base sm:text-lg leading-relaxed">
+            A maioria desiste não por falta de vontade, mas porque tenta seguir fichas copiadas de quem vive de academia. Na minha consultoria, o treino se encaixa na sua vida — e não o contrário.
+          </p>
+
+          <!-- 4 entregas em layout de índice de revista (sem cards genéricos) -->
+          <div class="border-t-2 border-navy divide-y divide-navy/20">
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">01</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Avaliação da sua rotina
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Dias reais que você vai treinar, tempo disponível, dores articulares e aparelhos da sua academia.
+              </p>
+            </div>
+
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">02</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Treino direto no App
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Vídeos demonstrativos, séries, repetições, descanso e histórico de cargas na palma da mão.
+              </p>
+            </div>
+
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">03</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Correção por vídeo
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Execução feia com peso demais não gera resultado. Você envia o vídeo e eu ajusto sua técnica.
+              </p>
+            </div>
+
+            <div class="py-4 grid grid-cols-12 gap-3 items-baseline">
+              <span class="col-span-2 sm:col-span-1 font-display text-2xl text-crimson">04</span>
+              <div class="col-span-10 sm:col-span-4 font-mono font-bold text-xs uppercase tracking-wider text-navy">
+                Ajustes de verdade
+              </div>
+              <p class="col-span-12 sm:col-span-7 text-sm text-navy/80">
+                Nada de ficar 6 meses com o mesmo papel ou trocar de exercício toda semana sem progredir carga.
+              </p>
+            </div>
+          </div>
+        </div>
+
       </div>
-      <div class="arch-body reveal">
-        <span class="eyebrow">O responsável técnico</span>
-        <h2>Lukas Capetinga</h2>
-        <span class="role">Educador físico · Especialista em hipertrofia</span>
-        <p>Mais de dez anos dedicados exclusivamente à construção física. A metodologia é fundamentada na ciência do esporte: treino tratado como sistema, não como rotina — cada variável existe por um motivo e é medida.</p>
-        <p>Nenhum protocolo é genérico. Histórico, limitações articulares, rotina e metas entram como parâmetros de projeto. O plano que sai é a engenharia reversa do físico que você quer construir — sustentável, técnico e auditável a cada ciclo.</p>
-        <div class="creds">
-          <div class="cred"><div class="n">10+</div><div class="l">anos de campo</div></div>
-          <div class="cred"><div class="n">500+</div><div class="l">projetos</div></div>
-          <div class="cred"><div class="n">BR</div><div class="l">atendimento online</div></div>
-          <div class="cred"><div class="n">CREF</div><div class="l">217730-G/SP</div></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       RESULTADOS REAIS (GALERIA FOLHA DE CONTATO + DEPOIMENTOS)
+  ========================================================== -->
+  <section id="resultados" class="bg-navy-mosaic text-paper py-16 sm:py-24 border-b-2 border-crimson">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Cabeçalho Editorial -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="inline-block bg-paper text-navy font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+            ★ Antes e Depois
+          </span>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase leading-none text-paper">
+            RESULTADOS <span class="bg-crimson px-2.5 py-0.5 rounded-sm">REAIS</span>
+          </h2>
+        </div>
+        <p class="font-serif italic text-xl sm:text-2xl text-paper/85 max-w-md">
+          Gente real, com rotina corrida, que parou de inventar moda e seguiu o plano.
+        </p>
+      </div>
+
+      <!-- Grade 6 Antes e Depois estilo Moldura de Revista -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
+
+        <!-- Caso 01 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t1-antes.webp" alt="Aluno 01 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t1-depois.webp" alt="Aluno 01 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">01 // Aluno</span>
+            <span class="text-crimson font-bold">Recomposição</span>
+          </div>
+        </article>
+
+        <!-- Caso 02 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t2-antes.webp" alt="Aluna 02 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t2-depois.webp" alt="Aluna 02 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">02 // Aluna</span>
+            <span class="text-crimson font-bold">Definição & Glúteo</span>
+          </div>
+        </article>
+
+        <!-- Caso 03 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t3-antes.webp" alt="Aluno 03 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t3-depois.webp" alt="Aluno 03 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">03 // Aluno</span>
+            <span class="text-crimson font-bold">Definição Abdominal</span>
+          </div>
+        </article>
+
+        <!-- Caso 04 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t4-antes.webp" alt="Aluna 04 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t4-depois.webp" alt="Aluna 04 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">04 // Aluna</span>
+            <span class="text-crimson font-bold">Emagrecimento</span>
+          </div>
+        </article>
+
+        <!-- Caso 05 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t5-antes.webp" alt="Aluno 05 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t5-depois.webp" alt="Aluno 05 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">05 // Aluno</span>
+            <span class="text-crimson font-bold">Hipertrofia</span>
+          </div>
+        </article>
+
+        <!-- Caso 06 -->
+        <article class="bg-paper text-navy p-2.5 rounded-md shadow-collage-crimson">
+          <div class="grid grid-cols-2 gap-1.5">
+            <div class="relative aspect-[3/4] bg-navy-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t7-antes.webp" alt="Aluna 06 Antes" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-navy text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Antes</span>
+            </div>
+            <div class="relative aspect-[3/4] bg-crimson-dark overflow-hidden rounded-sm">
+              <img src="images/transformacao/t7-depois.webp" alt="Aluna 06 Depois" class="w-full h-full object-cover">
+              <span class="absolute bottom-2 left-2 bg-crimson text-paper font-mono text-[10px] font-bold px-2 py-0.5 uppercase rounded-sm">Depois</span>
+            </div>
+          </div>
+          <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[11px] uppercase">
+            <span class="font-bold">06 // Aluna</span>
+            <span class="text-crimson font-bold">Tônus & Força</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Faixa Editorial de Depoimentos (Recorte Off-White com Bordas de Jornal) -->
+      <div class="bg-paper text-navy rounded-md border-2 border-paper overflow-hidden grid grid-cols-1 md:grid-cols-3 divide-y-2 md:divide-y-0 md:divide-x-2 divide-navy">
+
+        <!-- Fran Cristina -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div class="font-display text-5xl sm:text-6xl text-crimson leading-none">-12 kg</div>
+              <span class="font-mono text-[10px] uppercase bg-navy text-paper px-2 py-0.5 rounded-sm">3 meses</span>
+            </div>
+            <div class="mt-3 font-mono text-xs uppercase tracking-wider font-bold text-navy">
+              Fran Cristina <span class="font-normal text-navy/65">• Trimestral</span>
+            </div>
+            <div class="mt-1 font-mono text-[11px] text-navy/70">
+              72 kg → 60 kg • Objetivo: Definição
+            </div>
+            <blockquote class="mt-5 font-serif italic text-xl sm:text-2xl text-navy leading-snug">
+              "Minha evolução foi surreal: corpo mais firme, força aumentando e autoestima em alta. Ter alguém que entende e guia faz toda a diferença."
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- João Machado -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div class="font-display text-5xl sm:text-6xl text-crimson leading-none">+8 kg</div>
+              <span class="font-mono text-[10px] uppercase bg-navy text-paper px-2 py-0.5 rounded-sm">3 meses</span>
+            </div>
+            <div class="mt-3 font-mono text-xs uppercase tracking-wider font-bold text-navy">
+              João Machado <span class="font-normal text-navy/65">• Semestral</span>
+            </div>
+            <div class="mt-1 font-mono text-[11px] text-navy/70">
+              68 kg → 76 kg • Objetivo: Massa magra
+            </div>
+            <blockquote class="mt-5 font-serif italic text-xl sm:text-2xl text-navy leading-snug">
+              "Esses protocolos mudaram tudo. Mais forte, com muito mais disposição e vendo resultado real. O acompanhamento faz a diferença."
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- Mariana Mendes -->
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div class="font-display text-5xl sm:text-6xl text-crimson leading-none">+40%</div>
+              <span class="font-mono text-[10px] uppercase bg-navy text-paper px-2 py-0.5 rounded-sm">2 meses</span>
+            </div>
+            <div class="mt-3 font-mono text-xs uppercase tracking-wider font-bold text-navy">
+              Mariana Mendes <span class="font-normal text-navy/65">• Mensal</span>
+            </div>
+            <div class="mt-1 font-mono text-[11px] text-navy/70">
+              Supino 30 kg → 42 kg • Objetivo: Força
+            </div>
+            <blockquote class="mt-5 font-serif italic text-xl sm:text-2xl text-navy leading-snug">
+              "Senti uma diferença enorme: muito mais definida, rendendo mais e evoluindo nas cargas. Cada exercício tem um motivo claro."
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PLANOS E VALORES (GRADE EDITORIAL DE REVISTA)
+  ========================================================== -->
+  <section id="planos" class="bg-paper-editorial py-16 sm:py-24 border-b-2 border-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="inline-block bg-crimson text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+            ★ Planos da Consultoria
+          </span>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase text-navy leading-none">
+            ESCOLHA SEU <span class="text-crimson">CICLO</span>
+          </h2>
+        </div>
+        <p class="text-navy/80 max-w-md text-sm sm:text-base leading-relaxed">
+          Quanto mais longo o acompanhamento, mais fundo a gente vai na periodização — e menor fica o valor por mês. Sem contrato escondido e sem taxa surpresa.
+        </p>
+      </div>
+
+      <!-- Grade Unificada com Bordas Editoriais Fortes -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 border-2 border-navy rounded-md overflow-hidden bg-paper shadow-collage-navy">
+
+        <!-- MENSAL -->
+        <div class="p-6 sm:p-7 flex flex-col justify-between border-b-2 md:border-r-2 xl:border-b-0 border-navy">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-navy/60">Entrada</div>
+            <h3 class="font-display text-3xl uppercase text-navy mt-1">MENSAL</h3>
+            <div class="mt-4 pb-4 border-b border-navy/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-navy">R$150</span>
+                <span class="font-mono text-xs text-navy/70">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-navy/65 mt-1.5 uppercase">Total R$150 • 1 mês</div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-navy/85">
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Avaliação inicial completa (anamnese)</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Treino 100% individual no aplicativo</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Suporte direto comigo no WhatsApp</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Ajuste mensal do treino</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Mensal')" class="mt-8 w-full py-3.5 px-4 rounded-md border-2 border-navy text-navy hover:bg-navy hover:text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors">
+            Quero o Mensal
+          </button>
+        </div>
+
+        <!-- TRIMESTRAL (DESTAQUE EDITORIAL EM AZUL-MARINHO + CARIMBO VERMELHO) -->
+        <div class="bg-navy text-paper p-6 sm:p-7 flex flex-col justify-between border-b-2 xl:border-b-0 xl:border-r-2 border-navy relative">
+          <div>
+            <div class="inline-block bg-crimson text-paper font-mono text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-sm mb-3">
+              ★ Mais Escolhido
+            </div>
+            <h3 class="font-display text-3xl uppercase text-paper">TRIMESTRAL</h3>
+            <div class="font-serif italic text-paper/80 text-lg">Melhor custo-benefício</div>
+            <div class="mt-4 pb-4 border-b border-paper/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-paper">R$135</span>
+                <span class="font-mono text-xs text-paper/75">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-paper/80 mt-1.5 uppercase">Total R$405 • 3 meses</div>
+              <div class="font-mono text-[10px] text-paper bg-crimson/90 inline-block px-2 py-0.5 rounded-sm mt-2 uppercase">
+                Economia de R$45 (-10%)
+              </div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-paper/90">
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span><strong>Tudo do plano Mensal</strong></span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span>Auditoria de vídeo da sua execução</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span>Ajuste de protocolo a cada 45 dias</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson-light font-bold">★</span><span>Relatórios detalhados de evolução</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Trimestral')" class="mt-8 w-full py-3.5 px-4 rounded-md bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors shadow-md">
+            Quero o Trimestral →
+          </button>
+        </div>
+
+        <!-- SEMESTRAL -->
+        <div class="p-6 sm:p-7 flex flex-col justify-between border-b-2 md:border-b-0 md:border-r-2 border-navy">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest text-navy/60">Construção completa</div>
+            <h3 class="font-display text-3xl uppercase text-navy mt-1">SEMESTRAL</h3>
+            <div class="mt-4 pb-4 border-b border-navy/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-navy">R$120</span>
+                <span class="font-mono text-xs text-navy/70">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-navy/65 mt-1.5 uppercase">Total R$720 • 6 meses</div>
+              <div class="font-mono text-[10px] text-navy bg-navy/10 font-bold inline-block px-2 py-0.5 rounded-sm mt-2 uppercase">
+                Economia de R$180 (-20%)
+              </div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-navy/85">
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span><strong>Tudo do plano Trimestral</strong></span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Chamada de vídeo mensal de alinhamento</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Prioridade no atendimento</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Semestral')" class="mt-8 w-full py-3.5 px-4 rounded-md border-2 border-navy text-navy hover:bg-navy hover:text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors">
+            Quero o Semestral
+          </button>
+        </div>
+
+        <!-- ANUAL -->
+        <div class="p-6 sm:p-7 flex flex-col justify-between bg-paper-warm/50">
+          <div>
+            <div class="inline-block bg-navy text-paper font-mono text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-sm mb-2">
+              Menor valor / mês
+            </div>
+            <h3 class="font-display text-3xl uppercase text-navy">ANUAL</h3>
+            <div class="mt-4 pb-4 border-b border-navy/20">
+              <div class="flex items-baseline gap-1">
+                <span class="font-display text-5xl text-navy">R$100</span>
+                <span class="font-mono text-xs text-navy/70">/mês</span>
+              </div>
+              <div class="font-mono text-[11px] text-navy/65 mt-1.5 uppercase">Total R$1.200 • 12 meses</div>
+              <div class="font-mono text-[10px] text-crimson bg-crimson/10 font-bold inline-block px-2 py-0.5 rounded-sm mt-2 uppercase">
+                Economia de R$600 (-33%)
+              </div>
+            </div>
+            <ul class="mt-5 space-y-3 text-sm text-navy/85">
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span><strong>Tudo do plano Semestral</strong></span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Reavaliação trimestral completa</span></li>
+              <li class="flex items-start gap-2"><span class="text-crimson font-bold">★</span><span>Ciclo anual inteiro planejado</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="choosePlan('Anual')" class="mt-8 w-full py-3.5 px-4 rounded-md border-2 border-navy text-navy hover:bg-navy hover:text-paper font-mono font-bold text-xs uppercase tracking-widest transition-colors">
+            Quero o Anual
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Notas de Pagamento e Escopo -->
+      <div class="mt-6 font-mono text-[11px] uppercase tracking-wider text-navy/65 space-y-1">
+        <p>Pagamento via Pix, Cartão de Crédito ou Transferência • O valor total de cada ciclo aparece logo abaixo da parcela mensal equivalente.</p>
+        <p>Consultoria 100% focada em treinamento físico. Prescrição de dieta e suplementação são atribuições exclusivas de nutricionista.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SOBRE O LUKAS (PERFIL EDITORIAL DE REVISTA)
+  ========================================================== -->
+  <section id="sobre" class="bg-paper py-16 sm:py-24 border-b-2 border-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+        <!-- Foto P&B estilo editorial com fita vermelha -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-navy p-3 rounded-md shadow-collage-crimson -rotate-1">
+            <div class="absolute -top-3 right-8 w-24 h-6 bg-crimson rotate-3 rounded-sm"></div>
+            <div class="aspect-[4/5] overflow-hidden rounded-sm bg-navy-dark">
+              <!--
+                TROQUE O SRC ABAIXO PELA SUA FOTO ATENDENDO/TREINANDO
+              -->
+              <img
+                src="images/lukas/lukas-academia.jpeg"
+                alt="Lukas Capetinga acompanhando aluno"
+                class="w-full h-full object-cover grayscale contrast-110"
+              >
+            </div>
+            <div class="mt-2.5 px-1 flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-paper/85">
+              <span>Lukas Capetinga</span>
+              <span>CREF 217730-G/SP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Texto Editorial Direto -->
+        <div class="lg:col-span-7 space-y-5">
+          <span class="inline-block bg-navy text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm">
+            ★ Quem vai montar seu treino
+          </span>
+
+          <h2 class="font-display text-5xl sm:text-6xl uppercase text-navy leading-none">
+            LUKAS CAPETINGA
+          </h2>
+
+          <p class="font-serif italic text-2xl sm:text-3xl text-crimson leading-snug">
+            Educador Físico, especialista em hipertrofia e zero paciência para terrorismo fitness.
+          </p>
+
+          <div class="space-y-4 text-navy/85 text-base sm:text-lg leading-relaxed">
+            <p>
+              São mais de <strong>10 anos de prática real</strong> ajudando pessoas comuns — que trabalham o dia inteiro, têm vida social e não querem viver presas em marmita — a construir um físico mais forte, definido e sem dores.
+            </p>
+            <p>
+              Meu trabalho é simples e técnico: pegar o seu histórico, suas limitações articulares e o tempo que você realmente tem disponível, e transformar isso em um protocolo claro, progressivo e fácil de executar no app.
+            </p>
+          </div>
+
+          <div class="pt-5 border-t-2 border-navy grid grid-cols-2 sm:grid-cols-4 gap-4 font-mono">
+            <div>
+              <div class="font-display text-3xl text-navy">10+</div>
+              <div class="text-[10px] uppercase text-navy/65">Anos de campo</div>
+            </div>
+            <div>
+              <div class="font-display text-3xl text-crimson">500+</div>
+              <div class="text-[10px] uppercase text-navy/65">Alunos guiados</div>
+            </div>
+            <div>
+              <div class="font-display text-3xl text-navy">ONLINE</div>
+              <div class="text-[10px] uppercase text-navy/65">Todo o Brasil</div>
+            </div>
+            <div>
+              <div class="font-display text-3xl text-crimson">CREF</div>
+              <div class="text-[10px] uppercase text-navy/65">217730-G/SP</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MONTE SEU RESUMO E CHAME NO WHATSAPP (ESTILO FOLHA DE CADERNO)
+       Zero "processo seletivo" ou "candidato" — direto ao ponto!
+  ========================================================== -->
+  <section id="comecar" class="bg-navy-mosaic text-paper py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Esquerda: Escolhas Rápidas -->
+        <div class="lg:col-span-7 space-y-7">
+          <div>
+            <span class="inline-block bg-crimson text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+              ★ Comece Agora
+            </span>
+            <h2 class="font-display text-4xl sm:text-6xl uppercase leading-[0.95] text-paper">
+              MONTE SEU RESUMO<br>
+              <span class="font-serif italic lowercase font-normal text-paper/90 text-4xl sm:text-6xl">
+                e me chama no WhatsApp
+              </span>
+            </h2>
+            <p class="mt-4 text-paper/85 text-base leading-relaxed max-w-xl">
+              Selecione as opções abaixo em 30 segundos. Sua ficha já sai pronta para enviar direto no meu WhatsApp pra gente alinhar o seu início — sem enrolação.
+            </p>
+          </div>
+
+          <!-- 01 Objetivo -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              01 • Qual o seu objetivo principal? <span class="text-crimson-light">*</span>
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="objetivo">
+              <button type="button" data-value="Hipertrofia" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Hipertrofia
+              </button>
+              <button type="button" data-value="Emagrecimento e definição" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Emagrecimento e definição
+              </button>
+              <button type="button" data-value="Recomposição corporal" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Recomposição corporal
+              </button>
+              <button type="button" data-value="Força e performance" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Força e performance
+              </button>
+            </div>
+          </div>
+
+          <!-- 02 Nível -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              02 • Qual o seu nível hoje? <span class="text-crimson-light">*</span>
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="nivel">
+              <button type="button" data-value="Iniciante" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Iniciante
+              </button>
+              <button type="button" data-value="Intermediário" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Intermediário
+              </button>
+              <button type="button" data-value="Avançado" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Avançado
+              </button>
+            </div>
+          </div>
+
+          <!-- 03 Local -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              03 • Onde você treina? <span class="text-crimson-light">*</span>
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="local">
+              <button type="button" data-value="Academia" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Academia
+              </button>
+              <button type="button" data-value="Em casa / condomínio" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Em casa / condomínio
+              </button>
+              <button type="button" data-value="Ainda vou começar" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Ainda vou começar
+              </button>
+            </div>
+          </div>
+
+          <!-- 04 Plano -->
+          <div class="space-y-2.5">
+            <label class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              04 • Plano de interesse (opcional)
+            </label>
+            <div class="flex flex-wrap gap-2.5" data-group="plano">
+              <button type="button" data-value="Mensal" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Mensal
+              </button>
+              <button type="button" data-value="Trimestral" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Trimestral
+              </button>
+              <button type="button" data-value="Semestral" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Semestral
+              </button>
+              <button type="button" data-value="Anual" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Anual
+              </button>
+              <button type="button" data-value="Ainda estou decidindo" class="opt-btn px-4 py-3 rounded-md border-2 border-paper/30 bg-navy-dark/70 text-paper font-medium text-sm hover:border-paper transition-colors">
+                Ainda estou decidindo
+              </button>
+            </div>
+          </div>
+
+          <!-- 05 Nome -->
+          <div class="space-y-2">
+            <label for="aluno-nome" class="block font-mono text-xs font-bold uppercase tracking-widest text-paper">
+              05 • Seu nome <span class="text-crimson-light">*</span>
+            </label>
+            <input
+              id="aluno-nome"
+              type="text"
+              placeholder="Digite seu nome..."
+              autocomplete="name"
+              class="w-full max-w-md px-4 py-3.5 rounded-md border-2 border-paper/40 bg-paper text-navy placeholder:text-navy/45 focus:outline-none focus:border-crimson text-base font-medium"
+            >
+          </div>
+        </div>
+
+        <!-- Direita: Folha de Caderno Pautada com Clipe (Resumo ao Vivo) -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="relative bg-notebook text-navy rounded-md border-2 border-paper p-6 sm:p-8 shadow-collage-crimson">
+            <!-- Linha vermelha de margem esquerda do caderno -->
+            <div class="absolute top-0 bottom-0 left-7 w-px bg-crimson/35" aria-hidden="true"></div>
+
+            <!-- Clipe de papel SVG decorativo no topo -->
+            <svg class="absolute -top-5 right-7 w-10 h-12 text-crimson drop-shadow" viewBox="0 0 40 50" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M12 18 V36 C12 42 28 42 28 36 V12 C28 5 16 5 16 12 V32 C16 36 24 36 24 32 V16"/>
+            </svg>
+
+            <div class="pl-5 relative">
+              <div class="flex items-start justify-between border-b-2 border-navy pb-3">
+                <div>
+                  <h3 class="font-display text-2xl sm:text-3xl uppercase text-navy leading-none">SEU RESUMO</h3>
+                  <p class="font-serif italic text-lg text-crimson mt-0.5">Consultoria Lukas Capetinga</p>
+                </div>
+                <span id="ready-stamp" class="hidden border-2 border-crimson text-crimson font-display text-xs uppercase tracking-widest px-2 py-0.5 rounded-sm rotate-6">
+                  PRONTO ★
+                </span>
+              </div>
+
+              <!-- Dados preenchidos ao vivo -->
+              <dl class="mt-4 divide-y divide-navy/15 font-mono text-xs">
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Nome</dt>
+                  <dd id="out-nome" class="text-right text-navy/45 italic">preencher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Objetivo</dt>
+                  <dd id="out-objetivo" class="text-right text-navy/45 italic">escolher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Nível</dt>
+                  <dd id="out-nivel" class="text-right text-navy/45 italic">escolher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Local</dt>
+                  <dd id="out-local" class="text-right text-navy/45 italic">escolher...</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Plano</dt>
+                  <dd id="out-plano" class="text-right text-navy/75">a definir</dd>
+                </div>
+                <div class="py-3 flex justify-between gap-3">
+                  <dt class="uppercase text-navy/60">Personal</dt>
+                  <dd class="text-right text-navy font-bold">Lukas Capetinga</dd>
+                </div>
+              </dl>
+
+              <!-- Barra de progresso simples -->
+              <div class="mt-5">
+                <div class="flex justify-between font-mono text-[10px] uppercase tracking-wider text-navy/70 mb-1.5">
+                  <span id="progress-label">0 de 4 itens obrigatórios</span>
+                  <span id="progress-pct">0%</span>
+                </div>
+                <div class="w-full h-2 bg-navy/15 rounded-sm overflow-hidden">
+                  <div id="progress-fill" class="h-full bg-crimson transition-all duration-300 w-0"></div>
+                </div>
+              </div>
+
+              <!-- Mensagem de validação inline (sem alert) -->
+              <div id="validation-msg" class="hidden mt-4 p-3 rounded-md bg-crimson/10 border border-crimson text-crimson font-mono text-xs font-bold">
+                Falta preencher objetivo, nível, local ou seu nome pra montar a mensagem.
+              </div>
+
+              <!-- Botão WhatsApp -->
+              <button
+                id="send-whatsapp"
+                type="button"
+                class="mt-6 w-full py-4 px-5 rounded-md bg-crimson hover:bg-crimson-light text-paper font-mono font-bold text-xs sm:text-sm uppercase tracking-widest transition-colors shadow-md flex items-center justify-center gap-2"
+              >
+                <span>Enviar no WhatsApp</span>
+                <span aria-hidden="true">→</span>
+              </button>
+
+              <p class="mt-3 text-center font-mono text-[10px] uppercase tracking-wider text-navy/60">
+                Abre direto no WhatsApp com a mensagem pronta.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DÚVIDAS FREQUENTES (ESTILO Q&A DE REVISTA)
+  ========================================================== -->
+  <section id="faq" class="bg-paper-editorial py-16 sm:py-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="inline-block bg-navy text-paper font-mono text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-sm mb-3">
+          ★ Sem Dúvidas
+        </span>
+        <h2 class="font-display text-4xl sm:text-5xl uppercase text-navy leading-none">
+          PERGUNTAS FREQUENTES
+        </h2>
+      </div>
+
+      <div class="border-t-2 border-navy divide-y-2 divide-navy">
+        <!-- FAQ 1 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">01.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                Preciso treinar 6 dias por semana pra ter resultado?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Não. O treino é montado pro número de dias que realmente cabe na sua agenda (3, 4 ou 5x na semana), em sessões objetivas de 45 a 60 minutos. Constância num plano possível sempre ganha de uma ficha maluca que você abandona em 15 dias.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">02.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                Como recebo meu treino e tiro dúvidas de execução?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Tudo fica no aplicativo oficial com vídeo de cada exercício, séries, repetições e tempo de descanso. Qualquer dúvida você me chama no WhatsApp — e a partir do plano Trimestral, fazemos auditoria de vídeo da sua execução.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">03.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                Sou iniciante ou estou parado faz tempo. Dá pra começar?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Totalmente. Começar com orientação certa evita perder meses repetindo ficha genérica, protege suas articulações e te ensina a treinar com confiança desde a primeira semana.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-row">
+          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 group">
+            <span class="flex items-baseline gap-3">
+              <span class="font-display text-xl text-crimson">04.</span>
+              <span class="font-bold text-base sm:text-lg text-navy group-hover:text-crimson transition-colors">
+                A consultoria inclui dieta ou suplementação?
+              </span>
+            </span>
+            <span class="faq-plus font-mono text-2xl text-crimson shrink-0">+</span>
+          </button>
+          <div class="faq-body hidden pb-5 pl-8 text-sm sm:text-base text-navy/80 leading-relaxed">
+            Não. Por ética e legislação profissional, a consultoria é exclusivamente de treinamento físico. Plano alimentar e suplementação são atribuições exclusivas de nutricionista.
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- FAQ -->
-<section class="band" id="faq">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Especificações</span>
-      <h2>Perguntas frequentes</h2>
-    </div>
-    <div class="faq reveal">
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Como funciona a consultoria online?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Após a aplicação, fazemos a avaliação completa do seu perfil, objetivos e rotina. Com base nos dados, projeto um protocolo de treino individualizado, entregue na plataforma. O acompanhamento é contínuo via WhatsApp, com ajustes sempre que os dados pedirem.</p></div>
+  <!-- =========================================================
+       RODAPÉ EDITORIAL (ASSINATURA DOS SEUS POSTS)
+  ========================================================== -->
+  <footer class="bg-navy-dark text-paper border-t-4 border-crimson py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 font-mono text-xs uppercase tracking-widest text-paper/80">
+        <span>Consultoria Online</span>
+        <span class="font-display text-xl tracking-wider text-paper">LUKAS CAPETINGA PERSONAL</span>
+        <span>Musculação & Evolução</span>
       </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Preciso ter experiência em musculação?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Não. O protocolo é calibrado ao seu nível atual. Iniciante: padrão de movimento ensinado do zero e progressão gradual. Avançado: estímulos adequados para romper platô. O nível é apenas mais um parâmetro de projeto.</p></div>
-      </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Posso treinar em casa ou preciso de academia?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Onde for mais eficiente para você. O protocolo se adapta ao ambiente e aos equipamentos disponíveis — academia completa, home gym ou peso corporal. O acesso TotalPass amplia a rede de unidades disponíveis.</p></div>
-      </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Qual a diferença entre os protocolos?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Todos incluem avaliação inicial, treino individualizado e suporte direto. Engajamentos mais longos adicionam auditoria de vídeo da execução, chamadas de acompanhamento e reavaliações trimestrais — e quanto mais longo o plano, menor o valor por mês.</p></div>
-      </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Como é feito o pagamento?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>PIX, cartão de crédito ou transferência. Os detalhes são alinhados no contato inicial pelo WhatsApp, junto com a confirmação da vaga.</p></div>
-      </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Em quanto tempo vejo resultado?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Os primeiros dados de evolução costumam aparecer entre a 4ª e a 6ª semana, variando conforme aderência, alimentação e genética. O acompanhamento garante que cada ciclo seja lido e recalibrado para manter a curva ascendente.</p></div>
-      </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Quanto custa uma consultoria de musculação online?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Mensal: R$150. Trimestral: R$405 (R$135 por mês). Semestral: R$720 (R$120 por mês). Anual: R$1.200 (R$100 por mês). Todos incluem treino individualizado e suporte direto via WhatsApp — os engajamentos mais longos adicionam auditoria de vídeo, chamadas de acompanhamento e reavaliações.</p></div>
-      </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">A consultoria inclui dieta ou suplementação?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Não. A consultoria é de treino. Plano alimentar e prescrição de suplementos são atribuições do nutricionista — se você precisar, recomendo acompanhamento com um profissional de nutrição em paralelo ao protocolo.</p></div>
-      </div>
-      <div class="qitem">
-        <button class="qbtn" aria-expanded="false">Consultoria de musculação online funciona?<span class="ic" aria-hidden="true">+</span></button>
-        <div class="qans"><p>Funciona quando há método e acompanhamento real. Aqui o protocolo é individualizado, a execução é auditada por vídeo e as variáveis são recalibradas a cada ciclo — o mesmo rigor de um acompanhamento presencial, com registro de dados contínuo. São mais de 500 físicos projetados com esse sistema.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- APLICAR / FICHA DE PROJETO -->
-<section class="band apply" id="aplicar">
-  <div class="glow"></div>
-  <div class="wrap apply-inner">
-    <div class="reveal">
-      <span class="eyebrow">Iniciar projeto</span>
-      <h2>Monte sua ficha de projeto</h2>
-      <p class="lede">A consultoria opera por aplicação, com 10 novos projetos por mês. Responda às perguntas, veja sua ficha se preencher ao lado e envie a aplicação direto no WhatsApp — a primeira leitura de viabilidade é sem custo.</p>
-      <p class="bf-apply-note bf-only">Black Friday ativa · Escolha Trimestral, Semestral ou Anual na pergunta 04 — o desconto de 20% vai registrado na sua aplicação.</p>
-
-      <div class="qz-group" role="group" aria-labelledby="lblObjetivo">
-        <span class="qz-label" id="lblObjetivo">01 · Qual o objetivo?</span>
-        <div class="chips" data-group="objetivo">
-          <button class="chip" type="button" aria-pressed="false">Hipertrofia</button>
-          <button class="chip" type="button" aria-pressed="false">Emagrecimento e definição</button>
-          <button class="chip" type="button" aria-pressed="false">Força e performance</button>
-          <button class="chip" type="button" aria-pressed="false">Recomposição corporal</button>
+      <div class="mt-6 pt-5 border-t border-paper/15 flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-[11px] text-paper/60">
+        <span>@lukascapetinga.personal • CREF 217730-G/SP</span>
+        <div class="flex items-center gap-4">
+          <a href="https://instagram.com/lukascapetinga.personal" target="_blank" rel="noopener noreferrer" class="hover:text-paper underline underline-offset-4">
+            Instagram
+          </a>
+          <a href="#topo" class="hover:text-paper underline underline-offset-4">
+            Topo ↑
+          </a>
         </div>
       </div>
-      <div class="qz-group" role="group" aria-labelledby="lblNivel">
-        <span class="qz-label" id="lblNivel">02 · Qual o seu nível?</span>
-        <div class="chips" data-group="nivel">
-          <button class="chip" type="button" aria-pressed="false">Iniciante</button>
-          <button class="chip" type="button" aria-pressed="false">Intermediário</button>
-          <button class="chip" type="button" aria-pressed="false">Avançado</button>
-        </div>
-      </div>
-      <div class="qz-group" role="group" aria-labelledby="lblLocal">
-        <span class="qz-label" id="lblLocal">03 · Onde você treina?</span>
-        <div class="chips" data-group="local">
-          <button class="chip" type="button" aria-pressed="false">Academia</button>
-          <button class="chip" type="button" aria-pressed="false">Em casa / home gym</button>
-          <button class="chip" type="button" aria-pressed="false">Ainda vou começar</button>
-        </div>
-      </div>
-      <div class="qz-group" role="group" aria-labelledby="lblPlano">
-        <span class="qz-label" id="lblPlano">04 · Protocolo de interesse <span class="bf-hide">(opcional)</span><span class="bf-only">(escolha para garantir os 20% off)</span></span>
-        <div class="chips" data-group="plano">
-          <button class="chip" type="button" aria-pressed="false" data-plano="Mensal">Mensal</button>
-          <button class="chip" type="button" aria-pressed="false" data-plano="Trimestral">Trimestral</button>
-          <button class="chip" type="button" aria-pressed="false" data-plano="Semestral">Semestral</button>
-          <button class="chip" type="button" aria-pressed="false" data-plano="Anual">Anual</button>
-          <button class="chip" type="button" aria-pressed="false" data-plano="">Ainda não sei</button>
-        </div>
-      </div>
-      <div class="qz-field">
-        <span class="qz-label"><label for="nome">05 · Seu nome</label></span>
-        <input id="nome" type="text" placeholder="Como você quer ser chamado" autocomplete="name">
-      </div>
     </div>
+  </footer>
 
-    <div class="reveal">
-      <div class="brief">
-        <div class="brief-head">
-          <span class="t">Ficha de Projeto</span>
-          <span class="ref">REF // AC-2026</span>
-        </div>
-        <div class="brief-rows">
-          <div class="row"><span class="k">Candidato</span><span class="val empty" id="bNome">aguardando…</span></div>
-          <div class="row"><span class="k">Objetivo</span><span class="val empty" id="bObjetivo">aguardando…</span></div>
-          <div class="row"><span class="k">Nível</span><span class="val empty" id="bNivel">aguardando…</span></div>
-          <div class="row"><span class="k">Local de treino</span><span class="val empty" id="bLocal">aguardando…</span></div>
-          <div class="row"><span class="k">Protocolo</span><span class="val empty" id="bPlano">a definir</span></div>
-          <div class="row"><span class="k">Responsável técnico</span><span class="val">Lukas Capetinga · CREF 217730-G/SP</span></div>
-          <div class="row"><span class="k">Primeira leitura</span><span class="val">Sem custo</span></div>
-        </div>
-        <p class="brief-status" id="bStatus" aria-live="polite" role="status">Status // 0 de 4 campos preenchidos</p>
-        <button class="btn" id="sendBtn" disabled aria-describedby="bStatus">Enviar aplicação no WhatsApp <span class="arw" aria-hidden="true">→</span></button>
-        <span class="brief-note">A ficha abre o WhatsApp com a mensagem pronta. Nada é armazenado neste site.</span>
-      </div>
-    </div>
-  </div>
-</section>
+  <!-- =========================================================
+       JAVASCRIPT: FICHA INTERATIVA, PLANOS, FAQ E MENU MOBILE
+  ========================================================== -->
+  <script>
+    (function () {
+      'use strict';
 
-</main>
+      // =====================================================
+      // COLOQUE SEU WHATSAPP REAL AQUI (55 + DDD + NÚMERO)
+      // =====================================================
+      const WHATSAPP_NUMBER = '5511999999999';
 
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="brand" href="#top"><span class="dot"></span><span>LUKAS CAPETINGA<small>ARQUITETURA CORPORAL</small></span></a>
-        <p>Consultoria de musculação online e arquitetura corporal. Treino personalizado, correção de execução e periodização calculada — São Paulo / atendimento em todo o Brasil.</p>
-      </div>
-      <div class="foot-links">
-        <a href="https://www.instagram.com/lukascapetinga/" target="_blank" rel="noopener">Instagram →</a>
-        <a href="https://wa.me/5511948834582" target="_blank" rel="noopener">WhatsApp →</a>
-        <a href="mailto:contato@lukascapetinga.com.br">Email →</a>
-      </div>
-      <div class="foot-links">
-        <a href="/diagnostico/">Diagnóstico inicial →</a>
-        <a href="/calculadora/">Calculadora de metas →</a>
-      </div>
-      <div class="foot-links">
-        <a href="https://lukascapetinga.com.br/termos/TermosUso.pdf" target="_blank" rel="noopener">Termos de uso →</a>
-        <a href="https://lukascapetinga.com.br/termos/PoliticaPrivacidade.pdf" target="_blank" rel="noopener">Política de privacidade →</a>
-      </div>
-    </div>
-    <div class="foot-selos">
-      <span class="selo-txt">Recursos de acessibilidade no site · Conteúdo traduzível para Libras pelo VLibras (Governo Federal)</span>
-    </div>
-    <div class="foot-bottom">
-      <span>© Lukas Capetinga — Todos os direitos reservados</span>
-      <span>Lukas Capetinga · CREF 217730-G/SP · São Paulo / BR</span>
-    </div>
-  </div>
-</footer>
+      const state = {
+        objetivo: '',
+        nivel: '',
+        local: '',
+        plano: '',
+        nome: ''
+      };
 
-<a class="fab" href="https://wa.me/5511948834582?text=Ol%C3%A1%2C%20quero%20aplicar%20para%20a%20consultoria." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.39c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm0 18.02c-1.48 0-2.94-.4-4.2-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.06 8.06 0 0 1-1.24-4.31c0-4.45 3.62-8.07 8.08-8.07 4.45 0 8.07 3.62 8.07 8.07s-3.62 8.18-8.07 8.18h.15zm4.43-6.05c-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.5.11-.11.24-.28.37-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.65.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34 1 2.5.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg>
-</a>
+      const outNome = document.getElementById('out-nome');
+      const outObjetivo = document.getElementById('out-objetivo');
+      const outNivel = document.getElementById('out-nivel');
+      const outLocal = document.getElementById('out-local');
+      const outPlano = document.getElementById('out-plano');
+      const progressLabel = document.getElementById('progress-label');
+      const progressPct = document.getElementById('progress-pct');
+      const progressFill = document.getElementById('progress-fill');
+      const readyStamp = document.getElementById('ready-stamp');
+      const validationMsg = document.getElementById('validation-msg');
+      const inputNome = document.getElementById('aluno-nome');
+      const sendBtn = document.getElementById('send-whatsapp');
 
-<!-- Balão de acessibilidade -->
-<button class="a11y-fab" id="a11yFab" aria-label="Opções de acessibilidade" aria-expanded="false" aria-controls="a11yPanel">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
-</button>
-<div class="a11y-panel" id="a11yPanel" role="group" aria-label="Opções de acessibilidade">
-  <p class="a11y-title">Acessibilidade</p>
-  <div class="a11y-row">
-    <button class="a11y-btn" id="a11yMenos" type="button" aria-label="Diminuir tamanho do texto">A−</button>
-    <span class="a11y-escala" id="a11yEscala" aria-live="polite">100%</span>
-    <button class="a11y-btn" id="a11yMais" type="button" aria-label="Aumentar tamanho do texto">A+</button>
-  </div>
-  <div class="a11y-row"><button class="a11y-btn" id="a11yContraste" type="button" aria-pressed="false">Alto contraste</button></div>
-  <div class="a11y-row"><button class="a11y-btn" id="a11yLinks" type="button" aria-pressed="false">Destacar links</button></div>
-  <div class="a11y-row"><button class="a11y-btn" id="a11yParado" type="button" aria-pressed="false">Pausar animações</button></div>
-  <div class="a11y-row"><button class="a11y-btn" id="a11yReset" type="button">Restaurar padrão</button></div>
-</div>
+      // Atualiza visualmente a folha de caderno ao vivo
+      function renderSummary() {
+        try {
+          writeField(outNome, state.nome, 'preencher...');
+          writeField(outObjetivo, state.objetivo, 'escolher...');
+          writeField(outNivel, state.nivel, 'escolher...');
+          writeField(outLocal, state.local, 'escolher...');
+          writeField(outPlano, state.plano, 'a definir');
 
-<!-- VLibras — tradutor automático para Língua Brasileira de Sinais -->
-<div vw class="enabled">
-  <div vw-access-button class="active"></div>
-  <div vw-plugin-wrapper>
-    <div class="vw-plugin-top-wrapper"></div>
-  </div>
-</div>
-<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-<script>
-  if(window.VLibras)new window.VLibras.Widget('https://vlibras.gov.br/app');
-</script>
+          const filled = [
+            state.objetivo,
+            state.nivel,
+            state.local,
+            state.nome.trim()
+          ].filter(Boolean).length;
 
-<script>
-  // Menu mobile
-  var burger=document.getElementById('burger');
-  var menu=document.getElementById('mobileMenu');
-  burger.addEventListener('click',function(){
-    var open=menu.style.display==='flex';
-    menu.style.display=open?'none':'flex';
-    burger.setAttribute('aria-expanded',(!open).toString());
-    burger.setAttribute('aria-label',open?'Abrir menu':'Fechar menu');
-  });
-  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.style.display='none';burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Abrir menu');});});
+          const pct = Math.round((filled / 4) * 100);
+          progressLabel.textContent = `${filled} de 4 itens obrigatórios`;
+          progressPct.textContent = `${pct}%`;
+          progressFill.style.width = `${pct}%`;
 
-  // FAQ acordeão
-  document.querySelectorAll('.qitem').forEach(function(item,i){
-    var btn=item.querySelector('.qbtn');
-    var ans=item.querySelector('.qans');
-    btn.id='faq-btn-'+(i+1);
-    ans.id='faq-ans-'+(i+1);
-    ans.setAttribute('role','region');
-    ans.setAttribute('aria-labelledby',btn.id);
-    ans.setAttribute('aria-hidden','true');
-    btn.setAttribute('aria-controls',ans.id);
-  });
-  document.querySelectorAll('.qbtn').forEach(function(btn){
-    btn.addEventListener('click',function(){
-      var item=btn.parentElement;
-      var ans=item.querySelector('.qans');
-      var isOpen=item.classList.contains('open');
-      document.querySelectorAll('.qitem').forEach(function(i){
-        i.classList.remove('open');
-        var a=i.querySelector('.qans');
-        a.style.maxHeight=null;
-        a.setAttribute('aria-hidden','true');
-        i.querySelector('.qbtn').setAttribute('aria-expanded','false');
-      });
-      if(!isOpen){
-        item.classList.add('open');
-        ans.style.maxHeight=ans.scrollHeight+'px';
-        ans.setAttribute('aria-hidden','false');
-        btn.setAttribute('aria-expanded','true');
+          if (filled === 4) {
+            readyStamp.classList.remove('hidden');
+            validationMsg.classList.add('hidden');
+          } else {
+            readyStamp.classList.add('hidden');
+          }
+        } catch (err) {
+          console.error('Erro ao atualizar resumo:', err);
+        }
       }
-    });
-  });
 
-  // Ficha de Projeto — configurador
-  // Fonte única dos preços usados na mensagem (os da página estão no HTML acima).
-  var PLANOS={
-    Mensal:{meses:1,mes:150,total:150},
-    Trimestral:{meses:3,mes:135,total:405,bf:{mes:108,total:324}},
-    Semestral:{meses:6,mes:120,total:720,bf:{mes:96,total:576}},
-    Anual:{meses:12,mes:100,total:1200,bf:{mes:80,total:960}}
-  };
-  function brl(v){return 'R$'+v.toLocaleString('pt-BR');}
-  function bfAtivo(){return document.documentElement.classList.contains('bf');}
-  function descrevePlano(nome){
-    var p=PLANOS[nome];
-    if(!p)return '';
-    if(bfAtivo()&&p.bf){
-      return nome+' — Black Friday 20% off: '+brl(p.bf.total)+' ('+brl(p.bf.mes)+'/mês, de '+brl(p.total)+')';
-    }
-    return nome+' — '+brl(p.total)+(p.meses>1?' ('+brl(p.mes)+'/mês)':'');
-  }
-
-  var ficha={objetivo:'',nivel:'',local:'',nome:'',plano:''};
-  var obrigatorios={objetivo:'bObjetivo',nivel:'bNivel',local:'bLocal',nome:'bNome'};
-  var sendBtn=document.getElementById('sendBtn');
-  var statusEl=document.getElementById('bStatus');
-  var planoEl=document.getElementById('bPlano');
-
-  function atualizaFicha(){
-    var preenchidos=0;
-    Object.keys(obrigatorios).forEach(function(k){
-      var el=document.getElementById(obrigatorios[k]);
-      if(ficha[k]){el.textContent=ficha[k];el.classList.remove('empty');preenchidos++;}
-      else{el.textContent='aguardando…';el.classList.add('empty');}
-    });
-    if(ficha.plano){planoEl.textContent=descrevePlano(ficha.plano);planoEl.classList.remove('empty');}
-    else{planoEl.textContent='a definir';planoEl.classList.add('empty');}
-    statusEl.textContent='Status // '+preenchidos+' de 4 campos preenchidos';
-    var completo=preenchidos===4;
-    sendBtn.disabled=!completo;
-    if(completo){statusEl.textContent='Status // Ficha completa — pronta para envio';}
-  }
-
-  function marcaChip(group,chip){
-    group.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
-    chip.setAttribute('aria-pressed','true');
-  }
-
-  document.querySelectorAll('.chips').forEach(function(group){
-    var key=group.getAttribute('data-group');
-    group.querySelectorAll('.chip').forEach(function(chip){
-      chip.addEventListener('click',function(){
-        marcaChip(group,chip);
-        ficha[key]=chip.hasAttribute('data-plano')?chip.getAttribute('data-plano'):chip.textContent.trim();
-        atualizaFicha();
-      });
-    });
-  });
-
-  // Botões dos planos / ofertas preenchem a pergunta 04 antes de rolar até a ficha
-  var grupoPlano=document.querySelector('.chips[data-group="plano"]');
-  document.querySelectorAll('a[data-plano]').forEach(function(a){
-    a.addEventListener('click',function(){
-      var nome=a.getAttribute('data-plano');
-      var chip=grupoPlano.querySelector('.chip[data-plano="'+nome+'"]');
-      if(chip){marcaChip(grupoPlano,chip);ficha.plano=nome;atualizaFicha();}
-    });
-  });
-
-  document.getElementById('nome').addEventListener('input',function(){
-    ficha.nome=this.value.trim();
-    atualizaFicha();
-  });
-
-  sendBtn.addEventListener('click',function(){
-    if(sendBtn.disabled)return;
-    var linhas=[
-      bfAtivo()?'Olá Lukas, quero aplicar para a consultoria na Black Friday.':'Olá Lukas, quero aplicar para a consultoria.',
-      '',
-      'Nome: '+ficha.nome,
-      'Objetivo: '+ficha.objetivo,
-      'Nível: '+ficha.nivel,
-      'Onde treino: '+ficha.local,
-      'Protocolo: '+(ficha.plano?descrevePlano(ficha.plano):'ainda não sei')
-    ];
-    if(window.BF&&window.BF.preview)linhas.push('','[teste — pré-visualização da Black Friday]');
-    window.open('https://wa.me/5511948834582?text='+encodeURIComponent(linhas.join('\n')),'_blank');
-  });
-
-  // Black Friday — relógio e troca automática de modo na virada (00:00 e 23:59 BRT)
-  (function(){
-    if(!window.BF)return;
-    var htmlEl=document.documentElement;
-    var fab=document.querySelector('.fab');
-    var FAB_NORMAL=fab.getAttribute('href');
-    var FAB_BF='https://wa.me/5511948834582?text='+encodeURIComponent('Olá, quero aproveitar a Black Friday da consultoria (20% off).');
-    var hs=document.querySelectorAll('.bf-h'),ms=document.querySelectorAll('.bf-m'),ss=document.querySelectorAll('.bf-s'),strip=document.querySelectorAll('.bf-strip-time');
-    // Na pré-visualização fora da data, o relógio conta até a próxima meia-noite de Brasília.
-    function alvo(){
-      var t=Date.now();
-      if(t>=BF.inicio&&t<BF.fim)return BF.fim;
-      var DIA=864e5,OFF=3*36e5;
-      return Math.floor((t-OFF)/DIA)*DIA+DIA+OFF;
-    }
-    function dois(n){return (n<10?'0':'')+n;}
-    function set(list,v){for(var i=0;i<list.length;i++)list[i].textContent=v;}
-    var estado=null;
-    function tick(){
-      var ativo=BF.ativo();
-      if(ativo!==estado){
-        estado=ativo;
-        htmlEl.classList.toggle('bf',ativo);
-        fab.setAttribute('href',ativo?FAB_BF:FAB_NORMAL);
-        atualizaFicha();
+      function writeField(el, value, fallback) {
+        if (!el) return;
+        if (value && value.trim()) {
+          el.textContent = value.trim();
+          el.classList.remove('text-navy/45', 'italic');
+          el.classList.add('text-navy', 'font-bold');
+        } else {
+          el.textContent = fallback;
+          el.classList.remove('text-navy', 'font-bold');
+          el.classList.add('text-navy/45', 'italic');
+        }
       }
-      if(!ativo)return;
-      var r=Math.max(0,alvo()-Date.now());
-      var h=Math.floor(r/36e5),m=Math.floor(r%36e5/6e4),s=Math.floor(r%6e4/1e3);
-      set(hs,dois(h));set(ms,dois(m));set(ss,dois(s));
-      set(strip,dois(h)+':'+dois(m)+':'+dois(s));
-    }
-    tick();
-    // Só mantém o relógio rodando se a oferta estiver ativa ou começar nas próximas 24h.
-    if(BF.ativo()||(BF.inicio-Date.now()<864e5&&Date.now()<BF.fim))setInterval(tick,1000);
-    if(BF.preview){
-      var tag=document.createElement('div');
-      tag.className='bf-preview-tag';tag.setAttribute('role','status');
-      tag.textContent='Pré-visualização · Black Friday';
-      document.body.appendChild(tag);
-    }
-  })();
 
-  // Balão de acessibilidade
-  (function(){
-    var htmlEl=document.documentElement;
-    var fab=document.getElementById('a11yFab');
-    var panel=document.getElementById('a11yPanel');
-    var escalaEl=document.getElementById('a11yEscala');
-    var ESCALAS=[0.9,1,1.1,1.25,1.4];
-    var estado;
-    try{estado=JSON.parse(localStorage.getItem('a11y')||'{}');}catch(e){estado={};}
-    if(ESCALAS.indexOf(estado.escala)===-1)estado.escala=1;
-
-    var toggles=[
-      {id:'a11yContraste',chave:'contraste',classe:'a11y-contraste'},
-      {id:'a11yLinks',chave:'links',classe:'a11y-links'},
-      {id:'a11yParado',chave:'parado',classe:'a11y-parado'}
-    ];
-
-    function salvar(){try{localStorage.setItem('a11y',JSON.stringify(estado));}catch(e){}}
-    function aplicar(){
-      var suportaZoom=window.CSS&&CSS.supports&&CSS.supports('zoom','1.1');
-      if(suportaZoom){htmlEl.style.zoom=estado.escala===1?'':estado.escala;}
-      else{htmlEl.style.fontSize=estado.escala===1?'':(estado.escala*100)+'%';}
-      escalaEl.textContent=Math.round(estado.escala*100)+'%';
-      toggles.forEach(function(t){
-        htmlEl.classList.toggle(t.classe,!!estado[t.chave]);
-        document.getElementById(t.id).setAttribute('aria-pressed',(!!estado[t.chave]).toString());
-      });
-    }
-    function mudarEscala(dir){
-      var i=ESCALAS.indexOf(estado.escala);
-      i=Math.min(Math.max(i+dir,0),ESCALAS.length-1);
-      estado.escala=ESCALAS[i];
-      aplicar();salvar();
-    }
-    document.getElementById('a11yMais').addEventListener('click',function(){mudarEscala(1);});
-    document.getElementById('a11yMenos').addEventListener('click',function(){mudarEscala(-1);});
-    toggles.forEach(function(t){
-      document.getElementById(t.id).addEventListener('click',function(){
-        estado[t.chave]=!estado[t.chave];aplicar();salvar();
-      });
-    });
-    document.getElementById('a11yReset').addEventListener('click',function(){
-      estado={escala:1};aplicar();salvar();
-    });
-    fab.addEventListener('click',function(){
-      var aberto=panel.classList.toggle('open');
-      fab.setAttribute('aria-expanded',aberto.toString());
-      if(aberto)panel.querySelector('button').focus();
-    });
-    document.addEventListener('keydown',function(e){
-      if(e.key==='Escape'&&panel.classList.contains('open')){
-        panel.classList.remove('open');
-        fab.setAttribute('aria-expanded','false');
-        fab.focus();
+      function highlightButton(groupName, selectedValue) {
+        const group = document.querySelector(`[data-group="${groupName}"]`);
+        if (!group) return;
+        group.querySelectorAll('.opt-btn').forEach((btn) => {
+          const active = btn.dataset.value === selectedValue;
+          if (active) {
+            btn.classList.remove('bg-navy-dark/70', 'border-paper/30', 'text-paper');
+            btn.classList.add('bg-crimson', 'border-paper', 'text-paper', 'font-bold');
+          } else {
+            btn.classList.remove('bg-crimson', 'border-paper', 'font-bold');
+            btn.classList.add('bg-navy-dark/70', 'border-paper/30', 'text-paper');
+          }
+        });
       }
-    });
-    document.addEventListener('click',function(e){
-      if(panel.classList.contains('open')&&!panel.contains(e.target)&&!fab.contains(e.target)){
-        panel.classList.remove('open');
-        fab.setAttribute('aria-expanded','false');
-      }
-    });
-    aplicar();
-  })();
 
-  // Reveal on scroll
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
-  },{threshold:0.12});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-</script>
+      // Bind dos grupos de botões
+      document.querySelectorAll('[data-group]').forEach((group) => {
+        const groupName = group.dataset.group;
+        group.querySelectorAll('.opt-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state[groupName] = btn.dataset.value;
+            highlightButton(groupName, btn.dataset.value);
+            renderSummary();
+          });
+        });
+      });
+
+      // Bind do campo de nome
+      if (inputNome) {
+        inputNome.addEventListener('input', (e) => {
+          state.nome = e.target.value;
+          renderSummary();
+        });
+      }
+
+      // Clique em qualquer botão de plano lá em cima já pré-seleciona e rola pra ficha
+      window.choosePlan = function (planName) {
+        state.plano = planName;
+        highlightButton('plano', planName);
+        renderSummary();
+        const target = document.getElementById('comecar');
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+
+      // Envio pro WhatsApp com mensagem limpa e humana
+      if (sendBtn) {
+        sendBtn.addEventListener('click', () => {
+          const valid =
+            state.objetivo &&
+            state.nivel &&
+            state.local &&
+            state.nome.trim().length > 0;
+
+          if (!valid) {
+            validationMsg.classList.remove('hidden');
+            validationMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            return;
+          }
+
+          const planoTexto = state.plano || 'Ainda vou definir';
+          const texto =
+            `Oi, Lukas! Vim pelo seu site e montei meu resumo:\n\n` +
+            `• Nome: ${state.nome.trim()}\n` +
+            `• Objetivo: ${state.objetivo}\n` +
+            `• Nível: ${state.nivel}\n` +
+            `• Onde treino: ${state.local}\n` +
+            `• Plano de interesse: ${planoTexto}\n\n` +
+            `Quero saber como fazemos pra começar na consultoria!`;
+
+          window.open(
+            `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(texto)}`,
+            '_blank',
+            'noopener,noreferrer'
+          );
+        });
+      }
+
+      // Menu mobile
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+        });
+      }
+
+      // FAQ acordeão
+      document.querySelectorAll('.faq-row').forEach((row) => {
+        const btn = row.querySelector('.faq-btn');
+        const body = row.querySelector('.faq-body');
+        const plus = row.querySelector('.faq-plus');
+        if (!btn || !body || !plus) return;
+
+        btn.addEventListener('click', () => {
+          const opening = body.classList.contains('hidden');
+          document.querySelectorAll('.faq-row').forEach((other) => {
+            other.querySelector('.faq-body')?.classList.add('hidden');
+            const p = other.querySelector('.faq-plus');
+            if (p) p.textContent = '+';
+          });
+          if (opening) {
+            body.classList.remove('hidden');
+            plus.textContent = '−';
+          }
+        });
+      });
+
+      window.addEventListener('load', renderSummary);
+    })();
+  </script>
 </body>
 </html>
